@@ -1,0 +1,5106 @@
+[
+  {
+    "id": "barbet",
+    "slug": "barbet",
+    "name": "Barbet",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "The Barbet is a large water-loving gundog whose curly coat does not shed!",
+    "spotTip": "Look for a large, curly-coated dog with a fuzzy beard and floppy ears.",
+    "traits": {
+      "colors": ["black", "brown", "grey", "white"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "bracco-italiano",
+    "slug": "bracco-italiano",
+    "name": "Bracco Italiano",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "This large Italian pointer needs over two hours of daily exercise and loves country walks.",
+    "spotTip": "Spot a tall, short-haired dog with long floppy ears and a serious face.",
+    "traits": {
+      "colors": ["white", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "braque-d-auvergne",
+    "slug": "braque-d-auvergne",
+    "name": "Braque D'Auvergne",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "This rare French pointer is on the Imported Breed Register and thrives in the countryside.",
+    "spotTip": "Look for a big, short-coated pointer covered in dark speckles.",
+    "traits": {
+      "colors": ["black", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "brittany",
+    "slug": "brittany",
+    "name": "Brittany",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "This energetic medium gundog loves running in the countryside for over two hours a day.",
+    "spotTip": "Spot a compact, medium-sized gundog with silky ears and patchy fur.",
+    "traits": {
+      "colors": ["white", "brown", "gold", "spotted"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "english-setter",
+    "slug": "english-setter",
+    "name": "English Setter",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed! Setters got their name from 'setting' or crouching near hidden birds.",
+    "spotTip": "Look for a graceful, speckled dog with long silky feathers on its legs.",
+    "traits": {
+      "colors": ["white", "black", "brown", "spotted"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "german-longhaired-pointer",
+    "slug": "german-longhaired-pointer",
+    "name": "German Longhaired Pointer",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "This large pointer can locate, point, and fetch game on both land and water!",
+    "spotTip": "Spot a large brown dog with a wavy, feathered coat and floppy ears.",
+    "traits": {
+      "colors": ["brown", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "german-shorthaired-pointer",
+    "slug": "german-shorthaired-pointer",
+    "name": "German Shorthaired Pointer",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A Norfolk GSP won the Kennel Club Hunt, Point and Retrieve Championship in 2022!",
+    "spotTip": "Look for an athletic, short-coated dog with liver-brown patches.",
+    "traits": {
+      "colors": ["brown", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "german-wirehaired-pointer",
+    "slug": "german-wirehaired-pointer",
+    "name": "German Wirehaired Pointer",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Its tough, medium-length coat needs brushing more than once a week after muddy walks.",
+    "spotTip": "Spot a large, wiry-coated dog with bushy eyebrows and a scruffy beard.",
+    "traits": {
+      "colors": ["brown", "white", "grey", "spotted"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "gordon-setter",
+    "slug": "gordon-setter",
+    "name": "Gordon Setter",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "Only 93 Gordon Setter puppies were registered in 2025, making it a Vulnerable Native Breed.",
+    "spotTip": "Look for a large, shiny black-and-tan setter with long silky ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "hungarian-vizsla",
+    "slug": "hungarian-vizsla",
+    "name": "Hungarian Vizsla",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "This sleek, golden-rust gundog loves running for over two hours a day and lives past 12.",
+    "spotTip": "Spot a smooth, golden-brown pointer with matching brown eyes and nose.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "hungarian-wire-haired-vizsla",
+    "slug": "hungarian-wire-haired-vizsla",
+    "name": "Hungarian Wire Haired Vizsla",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Just like its smooth cousin, this wiry pointer loves big gardens and two-hour adventures.",
+    "spotTip": "Look for a golden-brown pointer with a scruffy beard and bushy brows.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "irish-red-and-white-setter",
+    "slug": "irish-red-and-white-setter",
+    "name": "Irish Red & White Setter",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Critically rare! Only 22 puppies were registered in 2025 on the Vulnerable Native Breeds list.",
+    "spotTip": "Spot a tall white setter with bright red-brown patches and silky ears.",
+    "traits": {
+      "colors": ["white", "brown", "spotted"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "irish-setter",
+    "slug": "irish-setter",
+    "name": "Irish Setter",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "With its high head and open nostrils, this speedy setter was bred to cover huge fields.",
+    "spotTip": "Look for a tall, chestnut-red dog with a flowing, silky coat.",
+    "traits": {
+      "colors": ["brown", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "italian-spinone",
+    "slug": "italian-spinone",
+    "name": "Italian Spinone",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "This sturdy, gentle Italian gundog loves long countryside walks and has a thick wiry coat.",
+    "spotTip": "Spot a big, scruffy dog with a bushy moustache and floppy ears.",
+    "traits": {
+      "colors": ["white", "brown", "gold", "spotted"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "korthals-griffon",
+    "slug": "korthals-griffon",
+    "name": "Korthals Griffon",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "An imported breed-register pointer that loves country life and over two hours of daily play.",
+    "spotTip": "Look for a large, grey-and-brown wiry dog with a shaggy beard.",
+    "traits": {
+      "colors": ["grey", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "lagotto-romagnolo",
+    "slug": "lagotto-romagnolo",
+    "name": "Lagotto Romagnolo",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A Lagotto Romagnolo named Orca won Crufts Best in Show in 2023, and its coat does not shed!",
+    "spotTip": "Spot a medium, teddy-bear dog covered in tight woolly curls.",
+    "traits": {
+      "colors": ["brown", "white", "gold", "spotted"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "large-munsterlander",
+    "slug": "large-munsterlander",
+    "name": "Large Munsterlander",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "This athletic black-and-white gundog loves active families with big gardens.",
+    "spotTip": "Look for a large black-and-white dog with a feathered tail and floppy ears.",
+    "traits": {
+      "colors": ["black", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "pointer",
+    "slug": "pointer",
+    "name": "Pointer",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Currently on the 'At Watch' list with 321 puppies in 2025, it freezes to 'point' at game.",
+    "spotTip": "Spot a sleek, short-haired dog with a dish-shaped nose and long tail.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "portuguese-pointer",
+    "slug": "portuguese-pointer",
+    "name": "Portuguese Pointer",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this medium pointer has a short coat and needs weekly brushing.",
+    "spotTip": "Look for a compact, golden-brown short-haired dog with floppy ears.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "retriever-chesapeake-bay",
+    "slug": "retriever-chesapeake-bay",
+    "name": "Retriever (Chesapeake Bay)",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Bred for icy water, this tough retriever has a short, water-repellent coat.",
+    "spotTip": "Spot a strong, brown retriever with wavy fur and amber eyes.",
+    "traits": {
+      "colors": ["brown", "gold"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "retriever-curly-coated",
+    "slug": "retriever-curly-coated",
+    "name": "Retriever (Curly Coated)",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Critically rare! Only 25 puppies were registered in 2025 on the Vulnerable Native Breeds list.",
+    "spotTip": "Look for a tall black or brown retriever covered in tight crisp curls.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "retriever-flat-coated",
+    "slug": "retriever-flat-coated",
+    "name": "Retriever (Flat Coated)",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A Flat Coated Retriever named Baxer from Norway won Crufts Best in Show in 2022!",
+    "spotTip": "Spot a glossy black or liver retriever with a wagging feathered tail.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "retriever-golden",
+    "slug": "retriever-golden",
+    "name": "Retriever (Golden)",
+    "group": "Gundog",
+    "rarity": "Common",
+    "size": "Large",
+    "points": 10,
+    "funFact": "The UK's 3rd most popular pedigree breed, known for its gentle nature and dense double coat!",
+    "spotTip": "Look for a friendly, cream-to-gold dog with a thick fluffy coat.",
+    "traits": {
+      "colors": ["gold", "white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "retriever-labrador",
+    "slug": "retriever-labrador",
+    "name": "Retriever (Labrador)",
+    "group": "Gundog",
+    "rarity": "Common",
+    "size": "Large",
+    "points": 10,
+    "funFact": "Britain's #1 dog! Over a million Labradors live in the UK and they won Crufts Obreedience 2025.",
+    "spotTip": "Spot a friendly, short-coated dog with a thick 'otter' tail.",
+    "traits": {
+      "colors": ["gold", "black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "retriever-nova-scotia-duck-tolling",
+    "slug": "retriever-nova-scotia-duck-tolling",
+    "name": "Retriever (Nova Scotia Duck Tolling)",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "The smallest retriever breed, bred to lure ducks near the shore with its playful antics.",
+    "spotTip": "Look for a medium red-gold retriever with white paws or chest.",
+    "traits": {
+      "colors": ["gold", "brown", "white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "slovakian-rough-haired-pointer",
+    "slug": "slovakian-rough-haired-pointer",
+    "name": "Slovakian Rough Haired Pointer",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this big grey pointer surprisingly does not shed!",
+    "spotTip": "Spot a large silver-grey dog with a scruffy beard and wiry fur.",
+    "traits": {
+      "colors": ["grey"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "small-munsterlander",
+    "slug": "small-munsterlander",
+    "name": "Small Munsterlander",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Despite its name, this medium imported pointer is not closely related to the Large Munsterlander.",
+    "spotTip": "Look for a medium brown-and-white dog with silky, feathered ears.",
+    "traits": {
+      "colors": ["brown", "white", "spotted"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "spaniel-american-cocker",
+    "slug": "spaniel-american-cocker",
+    "name": "Spaniel (American Cocker)",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Small in size but huge on energy, it needs daily brushing for its glamorous long coat.",
+    "spotTip": "Spot a small spaniel with a round head and super-long silky fur.",
+    "traits": {
+      "colors": ["black", "gold", "brown", "white"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "spaniel-american-water",
+    "slug": "spaniel-american-water",
+    "name": "Spaniel (American Water)",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "This rare imported spaniel has a curly, water-ready coat that does not shed!",
+    "spotTip": "Look for a medium chocolate-brown spaniel covered in tight curls.",
+    "traits": {
+      "colors": ["brown"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "spaniel-clumber",
+    "slug": "spaniel-clumber",
+    "name": "Spaniel (Clumber)",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed that won Crufts 2026 Best in Show with Bruin from Somerset!",
+    "spotTip": "Spot a heavy, mostly white spaniel with lemon or orange markings.",
+    "traits": {
+      "colors": ["white", "gold", "spotted"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "spaniel-cocker",
+    "slug": "spaniel-cocker",
+    "name": "Spaniel (Cocker)",
+    "group": "Gundog",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 2nd most popular pedigree breed! Its name comes from flushing out woodcock birds.",
+    "spotTip": "Look for a merry, small spaniel with long silky ears and wagging tail.",
+    "traits": {
+      "colors": ["gold", "black", "brown", "spotted"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "spaniel-english-springer",
+    "slug": "spaniel-english-springer",
+    "name": "Spaniel (English Springer)",
+    "group": "Gundog",
+    "rarity": "Common",
+    "size": "Medium",
+    "points": 15,
+    "funFact": "The UK's 6th most popular pedigree dog, bred to 'spring' or flush game from thick bushes!",
+    "spotTip": "Spot a bouncy, medium brown-and-white or black-and-white spaniel.",
+    "traits": {
+      "colors": ["brown", "white", "black", "spotted"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "spaniel-field",
+    "slug": "spaniel-field",
+    "name": "Spaniel (Field)",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 35,
+    "funFact": "Only 48 Field Spaniel puppies were registered in 2025, making it a Vulnerable Native Breed.",
+    "spotTip": "Look for a glossy, solid-coloured spaniel with long silky ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "spaniel-irish-water",
+    "slug": "spaniel-irish-water",
+    "name": "Spaniel (Irish Water)",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 35,
+    "funFact": "A Vulnerable Native Breed with only 40 puppies in 2025, famous for its non-shedding curls.",
+    "spotTip": "Spot a curly liver-brown dog with a smooth 'rat' tail and topknot.",
+    "traits": {
+      "colors": ["brown"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "spaniel-sussex",
+    "slug": "spaniel-sussex",
+    "name": "Spaniel (Sussex)",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 35,
+    "funFact": "Critically rare with just 15 puppies in 2025! A Sussex Spaniel won top vulnerable breed in 2020.",
+    "spotTip": "Look for a low, golden-liver spaniel with a shiny wavy coat.",
+    "traits": {
+      "colors": ["brown", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "spaniel-welsh-springer",
+    "slug": "spaniel-welsh-springer",
+    "name": "Spaniel (Welsh Springer)",
+    "group": "Gundog",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 213 puppies in 2025, always wearing rich red-and-white fur.",
+    "spotTip": "Spot a medium white spaniel with bright red-brown patches.",
+    "traits": {
+      "colors": ["white", "brown", "spotted"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "spanish-water-dog",
+    "slug": "spanish-water-dog",
+    "name": "Spanish Water Dog",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "This medium water-loving gundog has a woolly, non-shedding coat that can form cords!",
+    "spotTip": "Look for a medium curly dog with woolly fur that never gets brushed.",
+    "traits": {
+      "colors": ["brown", "black", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "weimaraner",
+    "slug": "weimaraner",
+    "name": "Weimaraner",
+    "group": "Gundog",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A Weimaraner won the Crufts 2024 Gundog Group! It comes in both short and long coats.",
+    "spotTip": "Spot a sleek, silvery-grey dog with floppy ears and pale eyes.",
+    "traits": {
+      "colors": ["grey"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "afghan-hound",
+    "slug": "afghan-hound",
+    "name": "Afghan Hound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "This tall sighthound has a long, silky coat that needs brushing every single day!",
+    "spotTip": "Look for a tall, graceful dog with super-long flowing fur and a topknot.",
+    "traits": {
+      "colors": ["gold", "black", "white", "grey"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "azawakh",
+    "slug": "azawakh",
+    "name": "Azawakh",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this sleek desert sighthound surprisingly does not shed.",
+    "spotTip": "Spot a very tall, super-slim hound with long legs and short, smooth fur.",
+    "traits": {
+      "colors": ["gold", "brown", "white"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "basenji",
+    "slug": "basenji",
+    "name": "Basenji",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A small, agile sight-and-scent hound with a short coat that lives well over 12 years.",
+    "spotTip": "Look for a small, smooth dog with pointy ears and a tightly curled tail.",
+    "traits": {
+      "colors": ["brown", "black", "white"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "basset-bleu-de-gascogne",
+    "slug": "basset-bleu-de-gascogne",
+    "name": "Basset Bleu De Gascogne",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An imported French scent hound that loves countryside walks of over two hours a day.",
+    "spotTip": "Spot a low, sturdy hound with speckled blue-grey fur and long floppy ears.",
+    "traits": {
+      "colors": ["grey", "black", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "basset-fauve-de-bretagne",
+    "slug": "basset-fauve-de-bretagne",
+    "name": "Basset Fauve De Bretagne",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "This cheerful little French scent hound has a wiry coat and loves long country adventures.",
+    "spotTip": "Look for a small, scruffy, golden-brown hound with long floppy ears.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "basset-griffon-vendeen-grand",
+    "slug": "basset-griffon-vendeen-grand",
+    "name": "Basset Griffon Vendeen (Grand)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A Grand Basset Griffon Vendeen from Croatia reached the Crufts 2026 Best in Show final!",
+    "spotTip": "Spot a shaggy, long-eared scent hound with bushy eyebrows and beard.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "basset-griffon-vendeen-petit",
+    "slug": "basset-griffon-vendeen-petit",
+    "name": "Basset Griffon Vendeen (Petit)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Smaller than its Grand cousin, this happy French hound has a rough coat and loves company.",
+    "spotTip": "Look for a small, scruffy white-and-brown hound with a cheerful wagging tail.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "basset-hound",
+    "slug": "basset-hound",
+    "name": "Basset Hound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Its super-long pendulous ears help trap ground scents when following a trail!",
+    "spotTip": "Spot a heavy, low-slung hound with huge floppy ears and wrinkly legs.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "bavarian-mountain-hound",
+    "slug": "bavarian-mountain-hound",
+    "name": "Bavarian Mountain Hound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Moved to the Breed Register in 2021, this mountain tracker loves two-hour country walks.",
+    "spotTip": "Look for a medium, reddish-brown hound with a dark mask and floppy ears.",
+    "traits": {
+      "colors": ["brown", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "beagle",
+    "slug": "beagle",
+    "name": "Beagle",
+    "group": "Hound",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "A classic British scent hound, small and sturdy with a super nose and cheerful bark.",
+    "spotTip": "Spot a small tricolour hound with floppy ears and a white-tipped tail.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "black-and-tan-coonhound",
+    "slug": "black-and-tan-coonhound",
+    "name": "Black & Tan Coonhound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this big scent hound is great at tracking trails in the woods.",
+    "spotTip": "Look for a large black-and-tan hound with very long, velvety floppy ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "bloodhound",
+    "slug": "bloodhound",
+    "name": "Bloodhound",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Critically rare! Only 5 Bloodhound puppies were registered in 2025 on the Vulnerable list.",
+    "spotTip": "Spot a giant, wrinkly hound with huge drooping ears and a super-sniffing nose.",
+    "traits": {
+      "colors": ["brown", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "borzoi",
+    "slug": "borzoi",
+    "name": "Borzoi",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "This tall, elegant sighthound has a silky, wavy coat and loves open countryside.",
+    "spotTip": "Look for a very tall, slim hound with a long narrow nose and silky fur.",
+    "traits": {
+      "colors": ["white", "gold", "brown", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "cirneco-dell-etna",
+    "slug": "cirneco-dell-etna",
+    "name": "Cirneco Dell'Etna",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An ancient Mediterranean sight-and-scent hound that is sleek, agile and easy to groom.",
+    "spotTip": "Spot a medium, tan-coloured hound with big pointy ears and a slim build.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "dachshund-long-haired",
+    "slug": "dachshund-long-haired",
+    "name": "Dachshund (Long Haired)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Its long, silky coat needs brushing more than once a week, and it lives over 12 years.",
+    "spotTip": "Look for a long, low dog with flowing silky fur and feathered ears.",
+    "traits": {
+      "colors": ["brown", "black", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "dachshund-miniature-long-haired",
+    "slug": "dachshund-miniature-long-haired",
+    "name": "Dachshund (Miniature Long Haired)",
+    "group": "Hound",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 9th most popular pedigree dog! Registrations jumped over fourfold since 2016.",
+    "spotTip": "Spot a tiny, sausage-shaped dog with soft, wavy fur and long silky ears.",
+    "traits": {
+      "colors": ["brown", "black", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "dachshund-miniature-smooth-haired",
+    "slug": "dachshund-miniature-smooth-haired",
+    "name": "Dachshund (Miniature Smooth Haired)",
+    "group": "Hound",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 4th most popular pedigree breed and #1 small dog, with 8,908 puppies in 2025!",
+    "spotTip": "Look for a tiny, smooth-coated sausage dog with short shiny fur.",
+    "traits": {
+      "colors": ["brown", "black", "gold", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "dachshund-miniature-wire-haired",
+    "slug": "dachshund-miniature-wire-haired",
+    "name": "Dachshund (Miniature Wire Haired)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A plucky little terrier-like dachshund with a scruffy beard and bushy eyebrows.",
+    "spotTip": "Spot a tiny sausage dog with a wiry coat and a funny fuzzy beard.",
+    "traits": {
+      "colors": ["brown", "grey", "black"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "dachshund-smooth-haired",
+    "slug": "dachshund-smooth-haired",
+    "name": "Dachshund (Smooth Haired)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "The full-sized smooth dachshund was originally bred to follow badgers underground.",
+    "spotTip": "Look for a medium sausage-shaped dog with a sleek, glossy short coat.",
+    "traits": {
+      "colors": ["brown", "black", "gold"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "dachshund-wire-haired",
+    "slug": "dachshund-wire-haired",
+    "name": "Dachshund (Wire Haired)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Maisie the Wire Haired Dachshund from Gloucestershire won Crufts Best in Show in 2020!",
+    "spotTip": "Spot a medium, long-bodied dog with a tough wiry coat and bushy brows.",
+    "traits": {
+      "colors": ["brown", "grey", "black"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "deerhound",
+    "slug": "deerhound",
+    "name": "Deerhound",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 128 puppies in 2025, built with arched loins for speed.",
+    "spotTip": "Look for a giant, shaggy grey sighthound with a gentle, noble face.",
+    "traits": {
+      "colors": ["grey"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "finnish-spitz",
+    "slug": "finnish-spitz",
+    "name": "Finnish Spitz",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A bright red-gold Nordic hound with pointy ears and a fluffy curled tail.",
+    "spotTip": "Spot a fox-like, bright-orange dog with pricked ears and a plumed tail.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "foxhound",
+    "slug": "foxhound",
+    "name": "Foxhound",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Only 5 Foxhounds were registered with the RKC in 2025, placing it on the Vulnerable list.",
+    "spotTip": "Look for a strong, muscular tricolour hound built for long country runs.",
+    "traits": {
+      "colors": ["white", "black", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "grand-bleu-de-gascogne",
+    "slug": "grand-bleu-de-gascogne",
+    "name": "Grand Bleu De Gascogne",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this giant French scent hound loves long country trails.",
+    "spotTip": "Spot a big, blue-speckled hound with tan eyebrows and huge floppy ears.",
+    "traits": {
+      "colors": ["grey", "black", "white", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "greyhound",
+    "slug": "greyhound",
+    "name": "Greyhound",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Only 10 RKC puppies in 2025! Its deep chest and arched back make it a champion sprinter.",
+    "spotTip": "Look for a tall, super-sleek hound with a narrow head and long muscular legs.",
+    "traits": {
+      "colors": ["black", "white", "grey", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "griffon-fauve-de-bretagne",
+    "slug": "griffon-fauve-de-bretagne",
+    "name": "Griffon Fauve De Bretagne",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An imported French scent hound with a rough golden coat and a friendly nature.",
+    "spotTip": "Spot a medium, scruffy golden-brown hound with floppy ears.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "hamiltonstovare",
+    "slug": "hamiltonstovare",
+    "name": "Hamiltonstovare",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A Swedish scent hound bred for stamina, needing over two hours of exercise a day.",
+    "spotTip": "Look for a tall, smooth tricolour hound with black back and tan legs.",
+    "traits": {
+      "colors": ["black", "brown", "white"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "harrier",
+    "slug": "harrier",
+    "name": "Harrier",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Critically rare! Only 7 Harrier puppies were registered in 2025 on the Vulnerable list.",
+    "spotTip": "Spot a hound that looks like a larger, taller Beagle with sturdy legs.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "ibizan-hound",
+    "slug": "ibizan-hound",
+    "name": "Ibizan Hound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A tall, athletic sighthound with huge upright ears and a sleek, speedy frame.",
+    "spotTip": "Look for a slender red-and-white hound with giant upright pointy ears.",
+    "traits": {
+      "colors": ["white", "brown", "gold"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "irish-wolfhound",
+    "slug": "irish-wolfhound",
+    "name": "Irish Wolfhound",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "The tallest hound breed! A Vulnerable Native Breed that won Crufts Top Vulnerable 2025-26.",
+    "spotTip": "Spot a towering, shaggy grey-or-brindle giant with a kind, bushy face.",
+    "traits": {
+      "colors": ["grey", "brown", "black", "white"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "norwegian-elkhound",
+    "slug": "norwegian-elkhound",
+    "name": "Norwegian Elkhound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A sturdy silver-grey Nordic hound with a thick double coat and a tightly curled tail.",
+    "spotTip": "Look for a wolf-grey, medium dog with pointy ears and a curled tail.",
+    "traits": {
+      "colors": ["grey", "black", "white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "otterhound",
+    "slug": "otterhound",
+    "name": "Otterhound",
+    "group": "Hound",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 35,
+    "funFact": "Critically rare with just 10 puppies in 2025! Its shaggy waterproof coat is unmistakable.",
+    "spotTip": "Spot a huge, scruffy hound with long floppy ears and a woolly beard.",
+    "traits": {
+      "colors": ["grey", "brown", "black", "white"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "pharaoh-hound",
+    "slug": "pharaoh-hound",
+    "name": "Pharaoh Hound",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "An ancient, tan-coloured sighthound with sleek fur and big upright pointy ears.",
+    "spotTip": "Look for a glowing, chestnut-tan hound with upright ears and amber eyes.",
+    "traits": {
+      "colors": ["brown", "gold"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "polish-hunting-dog-imp",
+    "slug": "polish-hunting-dog-imp",
+    "name": "Polish Hunting Dog (Imp)",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "Granted Royal Kennel Club recognition in 2024, this athletic hound loves active country life.",
+    "spotTip": "Spot a medium-large, black-and-tan short-coated hound with floppy ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "portuguese-podengo",
+    "slug": "portuguese-podengo",
+    "name": "Portuguese Podengo",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A lively little sight-and-scent hound that comes in smooth or wire coats.",
+    "spotTip": "Look for a small, alert hound with big upright ears and a keen expression.",
+    "traits": {
+      "colors": ["gold", "brown", "white"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "rhodesian-ridgeback",
+    "slug": "rhodesian-ridgeback",
+    "name": "Rhodesian Ridgeback",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Famous for the ridge of hair growing backwards along its spine!",
+    "spotTip": "Spot a large, muscular golden-red hound with a hair ridge down its back.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "saluki",
+    "slug": "saluki",
+    "name": "Saluki",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A super-fast desert sighthound with long silky feathers on its floppy ears.",
+    "spotTip": "Look for a graceful, slim hound with silky ear fringes and a curved tail.",
+    "traits": {
+      "colors": ["gold", "white", "black", "brown"],
+      "ears": "silky",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "sloughi",
+    "slug": "sloughi",
+    "name": "Sloughi",
+    "group": "Hound",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "An ancient North African sighthound with a smooth, short coat built for desert speed.",
+    "spotTip": "Spot a tall, slim fawn hound with a dark mask and floppy ears.",
+    "traits": {
+      "colors": ["gold", "brown", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "whippet",
+    "slug": "whippet",
+    "name": "Whippet",
+    "group": "Hound",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "UK registrations jumped 18% in 2026! Miuccia the Whippet won Crufts Best in Show 2025.",
+    "spotTip": "Look for a slim, speedy mini-Greyhound with an arched back and tucked tummy.",
+    "traits": {
+      "colors": ["grey", "brown", "black", "white"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "anatolian-shepherd-dog",
+    "slug": "anatolian-shepherd-dog",
+    "name": "Anatolian Shepherd Dog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A giant livestock guardian dog bred to protect flocks in rugged country terrain.",
+    "spotTip": "Spot a huge, muscular fawn dog with a dark mask and curled tail.",
+    "traits": {
+      "colors": ["gold", "white", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "australian-cattle-dog",
+    "slug": "australian-cattle-dog",
+    "name": "Australian Cattle Dog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A super-tough, speckled herding dog built to drive cattle across huge distances.",
+    "spotTip": "Look for a sturdy, speckled blue-grey or red heeler with pointy ears.",
+    "traits": {
+      "colors": ["grey", "brown", "black", "spotted"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "australian-shepherd",
+    "slug": "australian-shepherd",
+    "name": "Australian Shepherd",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Viking the Australian Shepherd from Birmingham won Crufts Best in Show in 2024!",
+    "spotTip": "Spot a medium, fluffy herding dog with merle patches or tri-colour fur.",
+    "traits": {
+      "colors": ["black", "brown", "white", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "bearded-collie",
+    "slug": "bearded-collie",
+    "name": "Bearded Collie",
+    "group": "Pastoral",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 158 puppies in 2025, famous for its bouncy, bearded look.",
+    "spotTip": "Look for a shaggy, medium herding dog with long hair covering its eyes.",
+    "traits": {
+      "colors": ["grey", "black", "brown", "white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "beauceron",
+    "slug": "beauceron",
+    "name": "Beauceron",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A large, athletic French herding dog that loves big gardens and two-hour adventures.",
+    "spotTip": "Spot a big, smooth black-and-tan shepherd dog with a long bushy tail.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "belgian-shepherd-dog-groenendael",
+    "slug": "belgian-shepherd-dog-groenendael",
+    "name": "Belgian Shepherd Dog (Groenendael)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "The all-black, long-haired Belgian Shepherd, super-smart and full of energy!",
+    "spotTip": "Look for a sleek, jet-black shepherd dog with pointy ears and fluffy ruff.",
+    "traits": {
+      "colors": ["black"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "belgian-shepherd-dog-laekenois",
+    "slug": "belgian-shepherd-dog-laekenois",
+    "name": "Belgian Shepherd Dog (Laekenois)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "The rarest Belgian Shepherd variety, easily spotted by its tousled, wiry fawn coat.",
+    "spotTip": "Spot a pointy-eared shepherd dog with rough, tousled fawn-coloured fur.",
+    "traits": {
+      "colors": ["gold", "brown"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "belgian-shepherd-dog-malinois",
+    "slug": "belgian-shepherd-dog-malinois",
+    "name": "Belgian Shepherd Dog (Malinois)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A super-athletic, short-coated Belgian Shepherd that excels at obedience and agility!",
+    "spotTip": "Look for a fawn, short-haired shepherd with a black mask and upright ears.",
+    "traits": {
+      "colors": ["gold", "brown", "black"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "belgian-shepherd-dog-tervueren",
+    "slug": "belgian-shepherd-dog-tervueren",
+    "name": "Belgian Shepherd Dog (Tervueren)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A long-haired Belgian Shepherd with a black mask and a thick, weatherproof coat.",
+    "spotTip": "Spot a fluffy fawn-or-grey shepherd with a black face and pointy ears.",
+    "traits": {
+      "colors": ["gold", "grey", "black"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "bergamasco",
+    "slug": "bergamasco",
+    "name": "Bergamasco",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, its long coat naturally forms flat, woolly mats!",
+    "spotTip": "Look for a big sheepdog covered in long, flat, corded mats of grey fur.",
+    "traits": {
+      "colors": ["grey", "black"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "border-collie",
+    "slug": "border-collie",
+    "name": "Border Collie",
+    "group": "Pastoral",
+    "rarity": "Common",
+    "size": "Medium",
+    "points": 15,
+    "funFact": "Ranked 3rd in the Dogs Trust survey! Famous for using its intense 'eye' to herd sheep.",
+    "spotTip": "Spot an athletic black-and-white collie with a white tip on its tail.",
+    "traits": {
+      "colors": ["black", "white", "brown", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "briard",
+    "slug": "briard",
+    "name": "Briard",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A large French herding dog with a long, flowing coat that needs brushing every day.",
+    "spotTip": "Look for a big, shaggy sheepdog with long hair over its eyes and a beard.",
+    "traits": {
+      "colors": ["gold", "black", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "catalan-sheepdog",
+    "slug": "catalan-sheepdog",
+    "name": "Catalan Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "A clever, medium Spanish sheepdog whose wavy coat surprisingly does not shed.",
+    "spotTip": "Spot a medium, shaggy sheepdog with a moustache and long wavy fur.",
+    "traits": {
+      "colors": ["gold", "grey", "brown", "black"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "collie-rough",
+    "slug": "collie-rough",
+    "name": "Collie (Rough)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "The famous 'Lassie' breed! Currently on the 'At Watch' list with 345 puppies in 2025.",
+    "spotTip": "Look for a graceful collie with a huge, fluffy white mane around its neck.",
+    "traits": {
+      "colors": ["gold", "white", "black", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "collie-smooth",
+    "slug": "collie-smooth",
+    "name": "Collie (Smooth)",
+    "group": "Pastoral",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with only 56 puppies in 2025 — the short-coated Rough Collie!",
+    "spotTip": "Spot a tall, smooth-coated collie with a long wedge head and tipped ears.",
+    "traits": {
+      "colors": ["gold", "white", "black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "estrela-mountain-dog",
+    "slug": "estrela-mountain-dog",
+    "name": "Estrela Mountain Dog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A giant Portuguese mountain guardian built to protect herds in cold weather.",
+    "spotTip": "Look for a massive, fluffy mountain dog with a dark mask and curved tail.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "finnish-lapphund",
+    "slug": "finnish-lapphund",
+    "name": "Finnish Lapphund",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Bred to herd reindeer in the Arctic, with a super-thick, weatherproof fluffy coat!",
+    "spotTip": "Spot a smiling, teddy-bear spitz dog with pointy ears and a fluffy tail.",
+    "traits": {
+      "colors": ["black", "brown", "white", "gold"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "german-shepherd-dog",
+    "slug": "german-shepherd-dog",
+    "name": "German Shepherd Dog",
+    "group": "Pastoral",
+    "rarity": "Common",
+    "size": "Large",
+    "points": 10,
+    "funFact": "The UK's 8th most popular pedigree breed, known for brains, loyalty and hard work!",
+    "spotTip": "Look for a large, wolf-like dog with upright pointy ears and black saddle.",
+    "traits": {
+      "colors": ["black", "brown", "gold"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "hungarian-kuvasz",
+    "slug": "hungarian-kuvasz",
+    "name": "Hungarian Kuvasz",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this giant all-white guardian has a thick wavy coat.",
+    "spotTip": "Spot a huge, pure-white sheepdog with dark eyes and wavy fur.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "hungarian-mudi",
+    "slug": "hungarian-mudi",
+    "name": "Hungarian Mudi",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Granted RKC recognition in June 2025! A clever, curly-coated Hungarian herder.",
+    "spotTip": "Look for a medium, pointy-eared herder with wavy or curly fur.",
+    "traits": {
+      "colors": ["black", "white", "grey", "brown"],
+      "ears": "pointy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "hungarian-puli",
+    "slug": "hungarian-puli",
+    "name": "Hungarian Puli",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Famous for its amazing mop-like corded coat that doesn't shed and bounces when it runs!",
+    "spotTip": "Spot a medium dog covered from head to toe in long dreadlocks.",
+    "traits": {
+      "colors": ["black", "white", "grey"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "hungarian-pumi",
+    "slug": "hungarian-pumi",
+    "name": "Hungarian Pumi",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A bouncy, curly-coated little terrier-like sheepdog that does not shed.",
+    "spotTip": "Look for a small, curly dog with funny pom-pom ears tipped at the top.",
+    "traits": {
+      "colors": ["grey", "black", "white", "gold"],
+      "ears": "pointy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "icelandic-sheepdog",
+    "slug": "icelandic-sheepdog",
+    "name": "Icelandic Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Newly recognised by the RKC in late 2024, this Nordic spitz has a cheerful smile!",
+    "spotTip": "Spot a medium, foxy-faced Nordic dog with pointy ears and a curled tail.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "komondor",
+    "slug": "komondor",
+    "name": "Komondor",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "A giant Hungarian guardian famous for its heavy, white, mop-like corded coat!",
+    "spotTip": "Look for a massive white dog that looks just like a giant walking mop.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "lancashire-heeler",
+    "slug": "lancashire-heeler",
+    "name": "Lancashire Heeler",
+    "group": "Pastoral",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 92 puppies in 2025, bred to herd cattle by nipping heels!",
+    "spotTip": "Spot a small, low black-and-tan dog with big bat-like ears and a big smile.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "maremma-sheepdog",
+    "slug": "maremma-sheepdog",
+    "name": "Maremma Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A large, snowy-white Italian guardian dog that protects flocks from predators.",
+    "spotTip": "Look for a huge, fluffy white sheepdog with floppy ears and dark nose.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "miniature-american-shepherd",
+    "slug": "miniature-american-shepherd",
+    "name": "Miniature American Shepherd",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Granted RKC recognition in April 2026! A smaller, agile version of the Aussie Shepherd.",
+    "spotTip": "Spot a medium, fluffy herding dog with merle or tri-colour markings.",
+    "traits": {
+      "colors": ["black", "brown", "white", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "norwegian-buhund",
+    "slug": "norwegian-buhund",
+    "name": "Norwegian Buhund",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "An ancient Viking farm dog with pointy ears, a short double coat and a curled tail.",
+    "spotTip": "Look for a medium wheaten or black spitz dog with a tightly curled tail.",
+    "traits": {
+      "colors": ["gold", "black"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "old-english-sheepdog",
+    "slug": "old-english-sheepdog",
+    "name": "Old English Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (218 puppies in 2025) famous for its huge shaggy grey-and-white coat.",
+    "spotTip": "Spot a giant, fluffy grey-and-white dog with hair falling over its eyes.",
+    "traits": {
+      "colors": ["grey", "white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "picardy-sheepdog",
+    "slug": "picardy-sheepdog",
+    "name": "Picardy Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this rare French sheepdog made agility history in 2026!",
+    "spotTip": "Look for a scruffy, fawn-or-grey sheepdog with big upright pointy ears.",
+    "traits": {
+      "colors": ["gold", "grey", "brown"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "polish-lowland-sheepdog",
+    "slug": "polish-lowland-sheepdog",
+    "name": "Polish Lowland Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A clever, shaggy herding dog with a long coat that needs brushing every single day.",
+    "spotTip": "Spot a medium, shaggy dog with a long fringe hiding its dark eyes.",
+    "traits": {
+      "colors": ["white", "grey", "black", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "pyrenean-mountain-dog",
+    "slug": "pyrenean-mountain-dog",
+    "name": "Pyrenean Mountain Dog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A gentle giant bred to guard sheep in snowy mountains with its thick white coat.",
+    "spotTip": "Look for a massive, fluffy white mountain dog with a calm expression.",
+    "traits": {
+      "colors": ["white", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "pyrenean-sheepdog-long-haired",
+    "slug": "pyrenean-sheepdog-long-haired",
+    "name": "Pyrenean Sheepdog (Long Haired)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A lively, wind-swept mountain herder built for stamina in the Pyrenees.",
+    "spotTip": "Spot a medium, shaggy sheepdog with a windswept face and bright eyes.",
+    "traits": {
+      "colors": ["grey", "gold", "black", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "pyrenean-sheepdog-smooth-faced",
+    "slug": "pyrenean-sheepdog-smooth-faced",
+    "name": "Pyrenean Sheepdog (Smooth Faced)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An imported French herder with shorter fur on its face than its Long Haired cousin.",
+    "spotTip": "Look for an agile, medium sheepdog with a smooth face and fluffy body.",
+    "traits": {
+      "colors": ["grey", "gold", "black", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "samoyed",
+    "slug": "samoyed",
+    "name": "Samoyed",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Bred to herd reindeer in Siberia, famous for its dazzling white coat and 'Sammy smile'!",
+    "spotTip": "Spot a snowy-white, super-fluffy dog that looks like it is always smiling.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "shetland-sheepdog",
+    "slug": "shetland-sheepdog",
+    "name": "Shetland Sheepdog",
+    "group": "Pastoral",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "Bred small and compact for the Shetland Isles, Shelties won Crufts Obreedience in 2020!",
+    "spotTip": "Look for a small, mini-Lassie dog with a huge fluffy mane and tipped ears.",
+    "traits": {
+      "colors": ["gold", "white", "black", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "swedish-lapphund",
+    "slug": "swedish-lapphund",
+    "name": "Swedish Lapphund",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this jet-black Arctic spitz was bred to herd reindeer.",
+    "spotTip": "Spot a medium, all-black fluffy spitz with pointy ears and curled tail.",
+    "traits": {
+      "colors": ["black"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "swedish-vallhund",
+    "slug": "swedish-vallhund",
+    "name": "Swedish Vallhund",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Often called the 'Viking Corgi', this small, sturdy herder has a wolf-grey coat.",
+    "spotTip": "Look for a short-legged, wolf-grey dog with pointy ears and a big smile.",
+    "traits": {
+      "colors": ["grey", "brown", "gold"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "turkish-kangal-dog",
+    "slug": "turkish-kangal-dog",
+    "name": "Turkish Kangal Dog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "A huge, powerful livestock guardian dog that loves wide open country spaces.",
+    "spotTip": "Spot a massive, fawn-coloured dog with a black mask and curled tail.",
+    "traits": {
+      "colors": ["gold", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "welsh-corgi-cardigan",
+    "slug": "welsh-corgi-cardigan",
+    "name": "Welsh Corgi (Cardigan)",
+    "group": "Pastoral",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with just 80 puppies in 2025! Unlike Pembrokes, it keeps a long tail.",
+    "spotTip": "Look for a low, sturdy corgi with huge bat ears and a long bushy tail.",
+    "traits": {
+      "colors": ["brown", "black", "white", "grey"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "welsh-corgi-pembroke",
+    "slug": "welsh-corgi-pembroke",
+    "name": "Welsh Corgi (Pembroke)",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Short-legged cattle heelers famous as royal favourites, with upright foxy ears!",
+    "spotTip": "Spot a short-legged, foxy-faced golden-and-white dog with upright ears.",
+    "traits": {
+      "colors": ["gold", "white", "brown", "black"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "white-swiss-shepherd-dog",
+    "slug": "white-swiss-shepherd-dog",
+    "name": "White Swiss Shepherd Dog",
+    "group": "Pastoral",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this snow-white shepherd loves active country walks.",
+    "spotTip": "Look for a large, pure-white shepherd dog with tall upright pointy ears.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "airedale-terrier",
+    "slug": "airedale-terrier",
+    "name": "Airedale Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Known as the 'King of Terriers', it is on the 'At Watch' list and does not shed!",
+    "spotTip": "Spot a large black-and-tan terrier with a wiry beard and folded ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "australian-terrier",
+    "slug": "australian-terrier",
+    "name": "Australian Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A small, brave terrier with a rough coat, pointy ears and a fluffy ruff around its neck.",
+    "spotTip": "Look for a tiny blue-and-tan or sandy terrier with upright pointy ears.",
+    "traits": {
+      "colors": ["grey", "brown", "gold"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "bedlington-terrier",
+    "slug": "bedlington-terrier",
+    "name": "Bedlington Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (188 puppies in 2025) that looks just like a little lamb!",
+    "spotTip": "Spot a curly, lamb-like terrier with a domed head and tassel-tipped ears.",
+    "traits": {
+      "colors": ["white", "grey", "brown"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "border-terrier",
+    "slug": "border-terrier",
+    "name": "Border Terrier",
+    "group": "Terrier",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "Bred with an otter-shaped head and narrow ribs so it could follow horses and go to ground.",
+    "spotTip": "Look for a small, grizzle-and-tan terrier with an adorable otter face.",
+    "traits": {
+      "colors": ["brown", "grey", "gold"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "bull-terrier",
+    "slug": "bull-terrier",
+    "name": "Bull Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Developed in Birmingham by James Hinks, famous for its unique egg-shaped head!",
+    "spotTip": "Spot a muscular, short-coated terrier with a smooth egg-shaped head.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "bull-terrier-miniature",
+    "slug": "bull-terrier-miniature",
+    "name": "Bull Terrier (Miniature)",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 143 puppies in 2025 — a pint-sized version of the Bull Terrier!",
+    "spotTip": "Look for a small, muscular terrier with pointy ears and an egg-shaped head.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "cairn-terrier",
+    "slug": "cairn-terrier",
+    "name": "Cairn Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Currently on the 'At Watch' list (447 puppies in 2025), this hardy Scottish terrier loves flats!",
+    "spotTip": "Spot a small, shaggy terrier with pointy ears and a cheeky foxy grin.",
+    "traits": {
+      "colors": ["grey", "gold", "brown", "black"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "cesky-terrier",
+    "slug": "cesky-terrier",
+    "name": "Cesky Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "A short-legged, silky-coated Czech terrier with a neat beard and friendly nature.",
+    "spotTip": "Look for a low, grey-blue or light-brown terrier with a clipped back and beard.",
+    "traits": {
+      "colors": ["grey", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "dandie-dinmont-terrier",
+    "slug": "dandie-dinmont-terrier",
+    "name": "Dandie Dinmont Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (88 puppies in 2025) famous for its big fluffy topknot!",
+    "spotTip": "Spot a long, low terrier with a big puffy white poof of hair on its head.",
+    "traits": {
+      "colors": ["grey", "gold", "white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "fox-terrier-smooth",
+    "slug": "fox-terrier-smooth",
+    "name": "Fox Terrier (Smooth)",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (92 puppies in 2025) that won Best in Show at the 2026 VNB Show!",
+    "spotTip": "Look for a smart, short-coated white terrier with black or tan patches.",
+    "traits": {
+      "colors": ["white", "black", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "fox-terrier-wire",
+    "slug": "fox-terrier-wire",
+    "name": "Fox Terrier (Wire)",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "On the 'At Watch' list with 313 puppies in 2025, famous for its crisp wiry coat and beard.",
+    "spotTip": "Spot a neat white-and-tan terrier with a boxy, bearded face.",
+    "traits": {
+      "colors": ["white", "black", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "glen-of-imaal-terrier",
+    "slug": "glen-of-imaal-terrier",
+    "name": "Glen of Imaal Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed from Ireland (61 puppies in 2025) that does not shed!",
+    "spotTip": "Look for a sturdy, low-slung Irish terrier with a scruffy beard and big paws.",
+    "traits": {
+      "colors": ["grey", "gold"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "irish-terrier",
+    "slug": "irish-terrier",
+    "name": "Irish Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "On the 'At Watch' list (308 puppies in 2025), this fiery red terrier is bold and loyal.",
+    "spotTip": "Spot a racy, bright-red wiry terrier with neat folded ears and beard.",
+    "traits": {
+      "colors": ["brown", "gold"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "jack-russell-terrier",
+    "slug": "jack-russell-terrier",
+    "name": "Jack Russell Terrier",
+    "group": "Terrier",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "Ranked 2nd in UK vet records! Recognised by the RKC in 2016, it won Crufts Obreedience 2024.",
+    "spotTip": "Look for a small, mostly white terrier with black or tan head markings.",
+    "traits": {
+      "colors": ["white", "black", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "kerry-blue-terrier",
+    "slug": "kerry-blue-terrier",
+    "name": "Kerry Blue Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (57 puppies in 2025) born black that turns blue-grey and never sheds!",
+    "spotTip": "Spot a medium, curly blue-grey terrier with a square bearded muzzle.",
+    "traits": {
+      "colors": ["grey"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "lakeland-terrier",
+    "slug": "lakeland-terrier",
+    "name": "Lakeland Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (93 puppies in 2025) that does not shed and reached Crufts 2026 final!",
+    "spotTip": "Look for a small, bold wiry terrier in tan, black-and-tan, or wheaten.",
+    "traits": {
+      "colors": ["gold", "black", "brown", "grey"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "manchester-terrier",
+    "slug": "manchester-terrier",
+    "name": "Manchester Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (74 puppies in 2025) that won Crufts Obreedience in 2022!",
+    "spotTip": "Spot a sleek, glossy black-and-tan terrier with neat folded ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "norfolk-terrier",
+    "slug": "norfolk-terrier",
+    "name": "Norfolk Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "On the 'At Watch' list with 365 puppies in 2025; unlike the Norwich, its ears drop down!",
+    "spotTip": "Look for a tiny, scruffy red-or-wheaten terrier with cute drop ears.",
+    "traits": {
+      "colors": ["brown", "gold", "black"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "norwich-terrier",
+    "slug": "norwich-terrier",
+    "name": "Norwich Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (116 puppies in 2025) — just like a Norfolk, but with pointy ears!",
+    "spotTip": "Spot a tiny, foxy-faced wiry terrier with neat upright pointy ears.",
+    "traits": {
+      "colors": ["brown", "gold", "black"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "parson-russell-terrier",
+    "slug": "parson-russell-terrier",
+    "name": "Parson Russell Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "Newly added to the Vulnerable Native Breeds list in 2025 with 292 puppies!",
+    "spotTip": "Look for a longer-legged white-and-tan terrier built to run with horses.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "scottish-terrier",
+    "slug": "scottish-terrier",
+    "name": "Scottish Terrier",
+    "group": "Terrier",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "On the 'At Watch' list with 312 puppies in 2025, famous for its long bushy beard and skirt!",
+    "spotTip": "Spot a low, solid-black or brindle terrier with pointy ears and a big beard.",
+    "traits": {
+      "colors": ["black", "gold", "grey"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "sealyham-terrier",
+    "slug": "sealyham-terrier",
+    "name": "Sealyham Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (111 puppies in 2025) with a long snowy-white coat that doesn't shed.",
+    "spotTip": "Look for a low, sturdy all-white terrier with a bushy beard and eyebrows.",
+    "traits": {
+      "colors": ["white", "gold"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "skye-terrier",
+    "slug": "skye-terrier",
+    "name": "Skye Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 35,
+    "funFact": "A Vulnerable Native Breed (45 puppies in 2025) — Barney the Skye won Top Vulnerable at Crufts 2019!",
+    "spotTip": "Spot a long, low terrier with a flowing coat and huge feathered bat ears.",
+    "traits": {
+      "colors": ["grey", "black", "gold"],
+      "ears": "bat",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "soft-coated-wheaten-terrier",
+    "slug": "soft-coated-wheaten-terrier",
+    "name": "Soft Coated Wheaten Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Medium",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed (92 puppies in 2025) with a soft, silky golden coat that doesn't shed.",
+    "spotTip": "Look for a medium, bouncing golden-wheaten dog with silky hair over its eyes.",
+    "traits": {
+      "colors": ["gold"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "staffordshire-bull-terrier",
+    "slug": "staffordshire-bull-terrier",
+    "name": "Staffordshire Bull Terrier",
+    "group": "Terrier",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 7th most popular pedigree dog! Famous for being bold, muscular and loving with kids.",
+    "spotTip": "Spot a muscular, short-haired dog with a broad smile and half-pricked ears.",
+    "traits": {
+      "colors": ["black", "brown", "white", "grey"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "welsh-terrier",
+    "slug": "welsh-terrier",
+    "name": "Welsh Terrier",
+    "group": "Terrier",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "Recently shifted to Vulnerable status (190 puppies in 2025), looking like a mini Airedale!",
+    "spotTip": "Look for a small, boxy black-and-tan terrier with a neat wiry beard.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "west-highland-white-terrier",
+    "slug": "west-highland-white-terrier",
+    "name": "West Highland White Terrier",
+    "group": "Terrier",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "Developed in Scotland so it was easy to spot on the moors! Always cheerful and pure white.",
+    "spotTip": "Spot a small, snowy-white terrier with pointy ears and a carrot-shaped tail.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "affenpinscher",
+    "slug": "affenpinscher",
+    "name": "Affenpinscher",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Its name means 'monkey terrier' in German because of its funny, whiskery little face!",
+    "spotTip": "Look for a tiny, scruffy black dog with a monkey-like bearded face.",
+    "traits": {
+      "colors": ["black", "grey"],
+      "ears": "pointy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "australian-silky-terrier",
+    "slug": "australian-silky-terrier",
+    "name": "Australian Silky Terrier",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A tiny toy terrier with a parting down the middle of its long, silky blue-and-tan coat.",
+    "spotTip": "Spot a tiny, silky blue-and-tan dog with pointy ears and long flowing hair.",
+    "traits": {
+      "colors": ["grey", "gold", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 2,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "bichon-frise",
+    "slug": "bichon-frise",
+    "name": "Bichon Frise",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A cheerful little powder-puff dog whose curly white coat does not shed!",
+    "spotTip": "Look for a small, fluffy white dog that looks like a walking cotton ball.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "bolognese",
+    "slug": "bolognese",
+    "name": "Bolognese",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "Given RKC championship status in 2025! A tiny, fluffy white lapdog that does not shed.",
+    "spotTip": "Spot a small, pure-white fluffy dog with dark eyes and floppy ears.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "cavalier-king-charles-spaniel",
+    "slug": "cavalier-king-charles-spaniel",
+    "name": "Cavalier King Charles Spaniel",
+    "group": "Toy",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 10th most popular pedigree breed! Won Crufts Obreedience in 2023.",
+    "spotTip": "Look for a gentle toy spaniel with big dark eyes and long silky ears.",
+    "traits": {
+      "colors": ["brown", "white", "black", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "chihuahua-long-coat",
+    "slug": "chihuahua-long-coat",
+    "name": "Chihuahua (Long Coat)",
+    "group": "Toy",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "One of the world's tiniest dogs, needing only 30 minutes of daily exercise!",
+    "spotTip": "Spot a tiny lapdog with huge upright ears and a fluffy, feathered tail.",
+    "traits": {
+      "colors": ["gold", "white", "black", "brown"],
+      "ears": "bat",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 2,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "chihuahua-smooth-coat",
+    "slug": "chihuahua-smooth-coat",
+    "name": "Chihuahua (Smooth Coat)",
+    "group": "Toy",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "A tiny, apple-headed companion with giant ears and a smooth, glossy short coat.",
+    "spotTip": "Look for a pocket-sized, short-haired dog with huge upright ears.",
+    "traits": {
+      "colors": ["gold", "white", "black", "brown"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 2,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "chinese-crested",
+    "slug": "chinese-crested",
+    "name": "Chinese Crested",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Comes in two types: Hairless (with a fluffy crest!) or Powderpuff (completely coated).",
+    "spotTip": "Spot a dainty toy dog with either hairless skin and tufts, or long soft fur.",
+    "traits": {
+      "colors": ["white", "grey", "black", "spotted"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "coton-de-tulear",
+    "slug": "coton-de-tulear",
+    "name": "Coton De Tulear",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "Given RKC championship status in 2025! Its long, cotton-soft white coat does not shed.",
+    "spotTip": "Look for a small, fluffy white dog with a cotton-soft coat and dark nose.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "english-toy-terrier-black-and-tan",
+    "slug": "english-toy-terrier-black-and-tan",
+    "name": "English Toy Terrier (Black & Tan)",
+    "group": "Toy",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with only 52 puppies in 2025, famous for its candle-flame ears!",
+    "spotTip": "Spot a tiny, sleek black-and-tan dog with tall upright 'candle-flame' ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 2,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "griffon-bruxellois",
+    "slug": "griffon-bruxellois",
+    "name": "Griffon Bruxellois",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A tiny Belgian toy dog with an expressive, bearded face and big dark eyes.",
+    "spotTip": "Look for a tiny, flat-faced dog with a cute beard and big round eyes.",
+    "traits": {
+      "colors": ["brown", "black"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "havanese",
+    "slug": "havanese",
+    "name": "Havanese",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A happy, bouncy little lapdog with a long, silky coat that does not shed.",
+    "spotTip": "Spot a small, long-haired dog with a plumed tail curled over its back.",
+    "traits": {
+      "colors": ["white", "gold", "brown", "black"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "italian-greyhound",
+    "slug": "italian-greyhound",
+    "name": "Italian Greyhound",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A miniature, dainty sighthound whose super-short coat does not shed!",
+    "spotTip": "Look for a tiny, ultra-slim greyhound with delicate long legs.",
+    "traits": {
+      "colors": ["grey", "gold", "black", "white"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "japanese-chin",
+    "slug": "japanese-chin",
+    "name": "Japanese Chin",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A quiet, cat-like little lapdog with a silky coat and a plumed tail.",
+    "spotTip": "Spot a tiny black-and-white or red-and-white dog with a wide flat face.",
+    "traits": {
+      "colors": ["white", "black", "brown"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "king-charles-spaniel",
+    "slug": "king-charles-spaniel",
+    "name": "King Charles Spaniel",
+    "group": "Toy",
+    "rarity": "Rare",
+    "size": "Small",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with only 56 puppies in 2025 — shorter-nosed than the Cavalier!",
+    "spotTip": "Look for a tiny, domed-head spaniel with super-long silky ears.",
+    "traits": {
+      "colors": ["brown", "white", "black", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "lowchen-little-lion-dog",
+    "slug": "lowchen-little-lion-dog",
+    "name": "Lowchen (Little Lion Dog)",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "Its name means 'Little Lion Dog' because it is often clipped to have a lion's mane!",
+    "spotTip": "Spot a small, cheerful dog clipped like a tiny lion with a tufted tail.",
+    "traits": {
+      "colors": ["gold", "black", "white", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "maltese",
+    "slug": "maltese",
+    "name": "Maltese",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "An ancient, snowy-white lapdog with a floor-length silky coat that does not shed.",
+    "spotTip": "Look for a tiny, pure-white dog with long, straight silky hair and dark eyes.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "miniature-pinscher",
+    "slug": "miniature-pinscher",
+    "name": "Miniature Pinscher",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A fearless, tiny smooth-coated dog with a high-stepping 'hackney' trot!",
+    "spotTip": "Spot a tiny, sleek black-and-tan or red dog with tall upright pointy ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 2,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "papillon",
+    "slug": "papillon",
+    "name": "Papillon",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Named after the French word for 'butterfly' because of its huge fringed ears!",
+    "spotTip": "Look for a tiny dog with giant, butterfly-wing ears covered in long fringes.",
+    "traits": {
+      "colors": ["white", "brown", "black", "spotted"],
+      "ears": "bat",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "pekingese",
+    "slug": "pekingese",
+    "name": "Pekingese",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "An ancient Chinese palace lapdog with a big lion-like mane and flat face.",
+    "spotTip": "Spot a small, flat-faced dog with a huge fluffy mane and rolling walk.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "white"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "pomeranian",
+    "slug": "pomeranian",
+    "name": "Pomeranian",
+    "group": "Toy",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "A tiny, foxy-faced spitz dog with a huge fluffy ruff and a cheerful, bouncy walk!",
+    "spotTip": "Look for a tiny ball of fluff with pointy ears and a tail curled on its back.",
+    "traits": {
+      "colors": ["gold", "brown", "white", "black"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "pug",
+    "slug": "pug",
+    "name": "Pug",
+    "group": "Toy",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "A wrinkly, flat-faced little companion with a tightly curled tail and big dark eyes.",
+    "spotTip": "Spot a small, chubby fawn-or-black dog with a squished wrinkly face.",
+    "traits": {
+      "colors": ["gold", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "russian-toy",
+    "slug": "russian-toy",
+    "name": "Russian Toy",
+    "group": "Toy",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "One of the smallest breeds in the world, with tall upright ears and dainty legs.",
+    "spotTip": "Look for a tiny, deer-like toy dog with huge upright ears.",
+    "traits": {
+      "colors": ["black", "brown", "gold"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "yorkshire-terrier",
+    "slug": "yorkshire-terrier",
+    "name": "Yorkshire Terrier",
+    "group": "Toy",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "Bred in Yorkshire! Its long, silky steel-blue and tan coat does not shed.",
+    "spotTip": "Spot a tiny, silky blue-and-gold dog with neat pointy ears and a topknot.",
+    "traits": {
+      "colors": ["grey", "gold", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "akita",
+    "slug": "akita",
+    "name": "Akita",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A large, powerful Japanese-origin guardian with a thick double coat and curled tail.",
+    "spotTip": "Look for a big, bear-headed dog with pointy ears and a tightly curled tail.",
+    "traits": {
+      "colors": ["white", "brown", "black", "grey"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "boston-terrier",
+    "slug": "boston-terrier",
+    "name": "Boston Terrier",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A smart, flat-faced little dog with a black-and-white coat that looks like a tuxedo!",
+    "spotTip": "Spot a small, tuxedo-patterned dog with upright bat ears and a flat face.",
+    "traits": {
+      "colors": ["black", "white"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "bulldog",
+    "slug": "bulldog",
+    "name": "Bulldog",
+    "group": "Utility",
+    "rarity": "Common",
+    "size": "Medium",
+    "points": 15,
+    "funFact": "A classic British icon with a heavy, wrinkly build, flat face and short smooth coat.",
+    "spotTip": "Look for a wide, stocky dog with a wrinkly pushed-in face and short legs.",
+    "traits": {
+      "colors": ["brown", "white", "gold"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 2,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "canaan-dog",
+    "slug": "canaan-dog",
+    "name": "Canaan Dog",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An ancient desert watchdog with upright pointy ears and a brush tail curled over its back.",
+    "spotTip": "Spot a medium, alert dog with pointy ears and a sandy-or-spotted coat.",
+    "traits": {
+      "colors": ["gold", "brown", "white", "black"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "chow-chow",
+    "slug": "chow-chow",
+    "name": "Chow Chow",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Famous for its huge lion-like mane and its amazing blue-black tongue!",
+    "spotTip": "Look for a fluffy, lion-like dog with scowling eyes and a blue-black tongue.",
+    "traits": {
+      "colors": ["gold", "black", "brown", "grey"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "dalmatian",
+    "slug": "dalmatian",
+    "name": "Dalmatian",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Born pure white! Its famous black or liver spots appear as the puppy grows.",
+    "spotTip": "Spot a tall, athletic white dog covered in round black or brown polka dots.",
+    "traits": {
+      "colors": ["white", "black", "brown", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "eurasier",
+    "slug": "eurasier",
+    "name": "Eurasier",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A calm, fluffy spitz-type dog bred from Chow Chows, Keeshonds and Samoyeds.",
+    "spotTip": "Look for a medium, teddy-bear spitz with pointy ears and a thick coat.",
+    "traits": {
+      "colors": ["gold", "grey", "black", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "french-bulldog",
+    "slug": "french-bulldog",
+    "name": "French Bulldog",
+    "group": "Utility",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 5th most popular pedigree dog in 2025, famous for its big upright 'bat' ears!",
+    "spotTip": "Spot a compact, muscular little dog with huge bat ears and a flat face.",
+    "traits": {
+      "colors": ["gold", "black", "white", "spotted"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "german-spitz-klein",
+    "slug": "german-spitz-klein",
+    "name": "German Spitz (Klein)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "The smaller German Spitz! A lively, fluffy little companion that loves flat living.",
+    "spotTip": "Look for a small, foxy-faced fluffy dog with a plumed tail over its back.",
+    "traits": {
+      "colors": ["white", "black", "brown", "gold"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "german-spitz-mittel",
+    "slug": "german-spitz-mittel",
+    "name": "German Spitz (Mittel)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "The medium-sized German Spitz, alert and fluffy with a rich double coat.",
+    "spotTip": "Spot a medium, foxy-faced spitz with pointy ears and a huge fluffy tail.",
+    "traits": {
+      "colors": ["white", "black", "brown", "gold"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "japanese-akita-inu",
+    "slug": "japanese-akita-inu",
+    "name": "Japanese Akita Inu",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "Given RKC championship status in 2025! A dignified Japanese spitz with a curled tail.",
+    "spotTip": "Look for a large, foxy-faced Japanese dog in red, white, or brindle.",
+    "traits": {
+      "colors": ["gold", "white", "brown"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "japanese-shiba-inu",
+    "slug": "japanese-shiba-inu",
+    "name": "Japanese Shiba Inu",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A small, agile Japanese spitz with a foxy face, curled tail and tidy, cat-like habits.",
+    "spotTip": "Spot a small, fox-like red-or-sesame dog with pointy ears and curled tail.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "white"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "japanese-spitz",
+    "slug": "japanese-spitz",
+    "name": "Japanese Spitz",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A dazzling, snowy-white spitz with pointy ears and a cloud-like fluffy coat!",
+    "spotTip": "Look for a small, pure-white fluffy dog with a smiling foxy face.",
+    "traits": {
+      "colors": ["white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "keeshond",
+    "slug": "keeshond",
+    "name": "Keeshond",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Known for the cute 'spectacles' markings around its eyes and huge silver-grey ruff!",
+    "spotTip": "Spot a medium, super-fluffy grey-and-black dog with dark glasses markings.",
+    "traits": {
+      "colors": ["grey", "black", "white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "kooikerhondje",
+    "slug": "kooikerhondje",
+    "name": "Kooikerhondje",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "Given RKC championship status in 2023! A Dutch decoy dog with black-tipped ears.",
+    "spotTip": "Look for a small red-and-white spaniel-like dog with black ear tips.",
+    "traits": {
+      "colors": ["white", "brown", "gold"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "korean-jindo",
+    "slug": "korean-jindo",
+    "name": "Korean Jindo",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, this loyal Korean hunting spitz has upright ears.",
+    "spotTip": "Spot a medium, athletic spitz dog with pointy ears and a curled tail.",
+    "traits": {
+      "colors": ["gold", "white", "black", "grey"],
+      "ears": "pointy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "lhasa-apso",
+    "slug": "lhasa-apso",
+    "name": "Lhasa Apso",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "An ancient Tibetan watchdog with a floor-length coat that does not shed!",
+    "spotTip": "Look for a small, long-haired dog with fur parting down its back and face.",
+    "traits": {
+      "colors": ["gold", "white", "grey", "black"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "long-low"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "miniature-schnauzer",
+    "slug": "miniature-schnauzer",
+    "name": "Miniature Schnauzer",
+    "group": "Utility",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "A finalist at Crufts 2026! A clever, non-shedding dog with a bushy beard and eyebrows.",
+    "spotTip": "Spot a small, boxy pepper-and-salt or black dog with big bushy eyebrows.",
+    "traits": {
+      "colors": ["grey", "black", "white"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "poodle-miniature",
+    "slug": "poodle-miniature",
+    "name": "Poodle (Miniature)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "A super-smart, curly-coated dog that does not shed and reached Crufts 2020 final!",
+    "spotTip": "Look for a small, bouncy curly-coated dog with a proud, prancing walk.",
+    "traits": {
+      "colors": ["black", "white", "brown", "grey"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "poodle-standard",
+    "slug": "poodle-standard",
+    "name": "Poodle (Standard)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Originally bred as water retrievers! Super intelligent with a non-shedding curly coat.",
+    "spotTip": "Spot a tall, athletic curly-coated dog with long floppy ears and proud stride.",
+    "traits": {
+      "colors": ["black", "white", "brown", "grey"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "poodle-toy",
+    "slug": "poodle-toy",
+    "name": "Poodle (Toy)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "The tiniest Poodle! A clever, non-shedding curly companion that reached Crufts 2022 final.",
+    "spotTip": "Look for a tiny, curly-coated dog with dark eyes and fluffy pompoms.",
+    "traits": {
+      "colors": ["black", "white", "brown", "gold"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "schipperke",
+    "slug": "schipperke",
+    "name": "Schipperke",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Known as the 'little black devil' on Belgian canal barges, with a foxy face and ruff!",
+    "spotTip": "Spot a small, jet-black foxy dog with pointy ears and a fluffy neck ruff.",
+    "traits": {
+      "colors": ["black"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "schnauzer",
+    "slug": "schnauzer",
+    "name": "Schnauzer",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "The standard medium Schnauzer — sturdy, bearded, and full of character!",
+    "spotTip": "Look for a medium, pepper-and-salt or black dog with a bushy beard.",
+    "traits": {
+      "colors": ["grey", "black"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "shar-pei",
+    "slug": "shar-pei",
+    "name": "Shar Pei",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Famous for its deep puppy wrinkles, tiny folded ears and blue-black tongue!",
+    "spotTip": "Spot a medium, wrinkly dog with tiny ears and a hippo-shaped muzzle.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "grey"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "shih-tzu",
+    "slug": "shih-tzu",
+    "name": "Shih Tzu",
+    "group": "Utility",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 15,
+    "funFact": "Its name means 'lion dog' and its long, flowing coat does not shed!",
+    "spotTip": "Look for a small, flat-faced dog with long silky hair and a curled tail.",
+    "traits": {
+      "colors": ["gold", "white", "black", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "tibetan-spaniel",
+    "slug": "tibetan-spaniel",
+    "name": "Tibetan Spaniel",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 20,
+    "funFact": "Historically perched on monastery walls as lookouts! Small, silky and feathered.",
+    "spotTip": "Spot a small, golden-or-black dog with feathered ears and a plumed tail.",
+    "traits": {
+      "colors": ["gold", "black", "white", "brown"],
+      "ears": "silky",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "tibetan-terrier",
+    "slug": "tibetan-terrier",
+    "name": "Tibetan Terrier",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Not a terrier at all, but an ancient Tibetan companion with a shaggy coat that doesn't shed!",
+    "spotTip": "Look for a medium, shaggy dog with snowshoe-like flat paws and long fringe.",
+    "traits": {
+      "colors": ["white", "black", "grey", "gold"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "xoloitzcuintle-mexican-hairless-intermediate",
+    "slug": "xoloitzcuintle-mexican-hairless-intermediate",
+    "name": "Xoloitzcuintle (Mexican Hairless Intermediate)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An ancient Aztec breed on the Imported Register — mostly hairless and non-shedding!",
+    "spotTip": "Spot a medium, sleek hairless dog with big bat ears and dark wrinkled skin.",
+    "traits": {
+      "colors": ["black", "grey", "brown"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "xoloitzcuintle-mexican-hairless-miniature",
+    "slug": "xoloitzcuintle-mexican-hairless-miniature",
+    "name": "Xoloitzcuintle (Mexican Hairless Miniature)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Small",
+    "points": 25,
+    "funFact": "The smallest Mexican Hairless dog! Smooth-skinned, warm to touch and non-shedding.",
+    "spotTip": "Look for a small, sleek hairless dog with huge upright ears.",
+    "traits": {
+      "colors": ["black", "grey", "brown"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "xoloitzcuintle-mexican-hairless-standard",
+    "slug": "xoloitzcuintle-mexican-hairless-standard",
+    "name": "Xoloitzcuintle (Mexican Hairless Standard)",
+    "group": "Utility",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "The largest Mexican Hairless dog, sleek and athletic with a non-shedding coat.",
+    "spotTip": "Spot a large, smooth hairless dog with upright ears and alert dark eyes.",
+    "traits": {
+      "colors": ["black", "grey", "brown"],
+      "ears": "bat",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "alaskan-malamute",
+    "slug": "alaskan-malamute",
+    "name": "Alaskan Malamute",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A giant, wolf-like Arctic sled dog built for pulling heavy loads over snow!",
+    "spotTip": "Look for a huge, fluffy grey-and-white sled dog with a plumed tail.",
+    "traits": {
+      "colors": ["grey", "black", "white"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "bernese-mountain-dog",
+    "slug": "bernese-mountain-dog",
+    "name": "Bernese Mountain Dog",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A gentle Swiss farm giant with a shiny tricolour coat and a big friendly smile!",
+    "spotTip": "Spot a giant, fluffy black dog with a white chest and rusty-tan cheeks.",
+    "traits": {
+      "colors": ["black", "white", "brown"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "bouvier-des-flandres",
+    "slug": "bouvier-des-flandres",
+    "name": "Bouvier Des Flandres",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A big, bearded Belgian farm dog whose rough, tousled coat does not shed!",
+    "spotTip": "Look for a large, blocky, scruffy dog with a huge beard and eyebrows.",
+    "traits": {
+      "colors": ["grey", "black", "gold"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "boxer",
+    "slug": "boxer",
+    "name": "Boxer",
+    "group": "Working",
+    "rarity": "Common",
+    "size": "Large",
+    "points": 15,
+    "funFact": "A bouncy, playful British favourite with a muscular body, flat muzzle and big heart!",
+    "spotTip": "Spot an athletic fawn-or-brindle dog with a square muzzle and white socks.",
+    "traits": {
+      "colors": ["brown", "gold", "white", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "bullmastiff",
+    "slug": "bullmastiff",
+    "name": "Bullmastiff",
+    "group": "Working",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 185 puppies in 2025, originally bred to guard estates!",
+    "spotTip": "Look for a giant, muscular fawn-or-brindle dog with a dark flat mask.",
+    "traits": {
+      "colors": ["gold", "brown", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "canadian-eskimo-dog",
+    "slug": "canadian-eskimo-dog",
+    "name": "Canadian Eskimo Dog",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "An ancient Arctic sled dog built for endurance in freezing polar weather.",
+    "spotTip": "Spot a sturdy, fluffy spitz sled dog with pointy ears and curled tail.",
+    "traits": {
+      "colors": ["white", "grey", "black", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "dobermann",
+    "slug": "dobermann",
+    "name": "Dobermann",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A sleek, athletic guard dog that reached the Crufts 2023 Best in Show final!",
+    "spotTip": "Look for a tall, super-sleek black-and-tan or brown-and-tan dog.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "dogue-de-bordeaux",
+    "slug": "dogue-de-bordeaux",
+    "name": "Dogue de Bordeaux",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A huge, wrinkly French mastiff with one of the biggest heads in the dog world!",
+    "spotTip": "Spot a massive, mahogany-fawn dog with a giant wrinkly head and jowls.",
+    "traits": {
+      "colors": ["brown", "gold"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "entlebucher-mountain-dog",
+    "slug": "entlebucher-mountain-dog",
+    "name": "Entlebucher Mountain Dog",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "On the Imported Breed Register, it is the smallest of the four Swiss mountain dogs!",
+    "spotTip": "Look for a medium, short-haired tricolour dog with black, white and tan.",
+    "traits": {
+      "colors": ["black", "white", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "german-pinscher",
+    "slug": "german-pinscher",
+    "name": "German Pinscher",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Given RKC championship status in April 2025! Sleek, agile and full of energy.",
+    "spotTip": "Spot a medium, smooth black-and-tan or red dog with neat folded ears.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "giant-schnauzer",
+    "slug": "giant-schnauzer",
+    "name": "Giant Schnauzer",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A huge, bearded working dog that does not shed and loves over two hours of exercise!",
+    "spotTip": "Look for a giant, jet-black or salt-and-pepper dog with a big bushy beard.",
+    "traits": {
+      "colors": ["black", "grey"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "great-dane",
+    "slug": "great-dane",
+    "name": "Great Dane",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "An extra-large gentle giant — one of the tallest dogs in the world!",
+    "spotTip": "Spot an extra-tall, sleek short-haired giant with long legs and noble head.",
+    "traits": {
+      "colors": ["gold", "black", "grey", "spotted"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "great-swiss-mountain-dog",
+    "slug": "great-swiss-mountain-dog",
+    "name": "Great Swiss Mountain Dog",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "The largest of the four Swiss mountain dogs, with a smooth tricolour coat.",
+    "spotTip": "Look for a huge, short-coated black dog with white chest and tan markings.",
+    "traits": {
+      "colors": ["black", "white", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "greenland-dog",
+    "slug": "greenland-dog",
+    "name": "Greenland Dog",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "An ancient polar sled dog with a thick, weatherproof coat built for Arctic trails.",
+    "spotTip": "Spot a powerful, wolf-like sled dog with pointy ears and a curled tail.",
+    "traits": {
+      "colors": ["white", "grey", "black", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "hovawart",
+    "slug": "hovawart",
+    "name": "Hovawart",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "An ancient German farm guard dog whose name means 'estate guard'!",
+    "spotTip": "Look for a large, golden-or-black-and-gold dog with long wavy fur.",
+    "traits": {
+      "colors": ["black", "gold"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "leonberger",
+    "slug": "leonberger",
+    "name": "Leonberger",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A gentle giant that reached Crufts 2024 final, looking just like a golden lion!",
+    "spotTip": "Spot a massive, fluffy golden-brown dog with a black face mask and mane.",
+    "traits": {
+      "colors": ["gold", "brown", "black"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "mastiff",
+    "slug": "mastiff",
+    "name": "Mastiff",
+    "group": "Working",
+    "rarity": "Rare",
+    "size": "Large",
+    "points": 30,
+    "funFact": "A Vulnerable Native Breed with 105 puppies in 2025 — a true gentle British giant!",
+    "spotTip": "Look for a giant, heavy fawn-or-brindle dog with a broad black mask.",
+    "traits": {
+      "colors": ["gold", "brown", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "neapolitan-mastiff",
+    "slug": "neapolitan-mastiff",
+    "name": "Neapolitan Mastiff",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "An ancient Italian guard dog famous for its huge, drooping facial wrinkles!",
+    "spotTip": "Spot a massive, blue-grey or black dog covered in heavy loose wrinkles.",
+    "traits": {
+      "colors": ["grey", "black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "newfoundland",
+    "slug": "newfoundland",
+    "name": "Newfoundland",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A famous water-rescue giant! Bob and a team of Newfoundlands won Crufts Hero Dog 2022.",
+    "spotTip": "Look for a giant, bear-like fluffy black or brown dog with webbed feet.",
+    "traits": {
+      "colors": ["black", "brown", "white"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "portuguese-water-dog",
+    "slug": "portuguese-water-dog",
+    "name": "Portuguese Water Dog",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "Bred to help fishermen! Its curly, waterproof coat does not shed.",
+    "spotTip": "Spot a medium, curly-coated black-or-brown dog with a tufted tail tip.",
+    "traits": {
+      "colors": ["black", "brown", "white"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "pyrenean-mastiff",
+    "slug": "pyrenean-mastiff",
+    "name": "Pyrenean Mastiff",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 25,
+    "funFact": "Interim RKC breed standard published in 2025! A giant white-and-patched mountain dog.",
+    "spotTip": "Look for a massive, fluffy white dog with dark face and body patches.",
+    "traits": {
+      "colors": ["white", "brown", "grey", "black"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "rottweiler",
+    "slug": "rottweiler",
+    "name": "Rottweiler",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A strong, muscular black-and-tan guardian dog with a short coat and loyal nature.",
+    "spotTip": "Spot a heavy, shiny black dog with crisp tan markings above its eyes.",
+    "traits": {
+      "colors": ["black", "brown"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 1
+    }
+  },
+  {
+    "id": "russian-black-terrier",
+    "slug": "russian-black-terrier",
+    "name": "Russian Black Terrier",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A giant, bearded black guard dog whose thick coat does not shed!",
+    "spotTip": "Look for a huge, jet-black scruffy dog with a big moustache and beard.",
+    "traits": {
+      "colors": ["black"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "siberian-husky",
+    "slug": "siberian-husky",
+    "name": "Siberian Husky",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 20,
+    "funFact": "A speedy, wolf-like sled dog famous for its striking blue or multi-coloured eyes!",
+    "spotTip": "Spot an athletic, grey-or-black-and-white sled dog with bright blue eyes.",
+    "traits": {
+      "colors": ["grey", "black", "white", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 4,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "st-bernard",
+    "slug": "st-bernard",
+    "name": "St. Bernard",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "Famous Alpine search-and-rescue giant! Huge, gentle and unmistakable.",
+    "spotTip": "Look for an extra-large red-and-white dog with a dark mask and sad eyes.",
+    "traits": {
+      "colors": ["brown", "white", "black"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 3
+    }
+  },
+  {
+    "id": "tibetan-mastiff",
+    "slug": "tibetan-mastiff",
+    "name": "Tibetan Mastiff",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Large",
+    "points": 20,
+    "funFact": "A giant mountain guardian that won back-to-back Best of Group at Crufts 2025–2026!",
+    "spotTip": "Spot a huge, lion-maned dog with a thick fluffy coat and curled tail.",
+    "traits": {
+      "colors": ["black", "brown", "gold", "grey"],
+      "ears": "floppy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 3,
+      "energy": 3,
+      "fluffiness": 5
+    }
+  },
+  {
+    "id": "yakutian-laika",
+    "slug": "yakutian-laika",
+    "name": "Yakutian Laika",
+    "group": "Working",
+    "rarity": "Uncommon",
+    "size": "Medium",
+    "points": 25,
+    "funFact": "Granted RKC recognition in April 2026! An ancient Siberian sled and reindeer dog.",
+    "spotTip": "Look for a fluffy white-and-patched sled dog with bright blue or dark eyes.",
+    "traits": {
+      "colors": ["white", "black", "grey", "brown"],
+      "ears": "pointy",
+      "coat": "fluffy",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 5,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "cockapoo",
+    "slug": "cockapoo",
+    "name": "Cockapoo",
+    "group": "Crossbreed",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's #1 named crossbreed (5.8% of all UK dogs), mixing a Cocker Spaniel and Poodle!",
+    "spotTip": "Spot a cheerful, teddy-bear dog with wavy or curly fur and floppy ears.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "white"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "cavapoo",
+    "slug": "cavapoo",
+    "name": "Cavapoo",
+    "group": "Crossbreed",
+    "rarity": "Common",
+    "size": "Small",
+    "points": 10,
+    "funFact": "The UK's 2nd most popular named crossbreed (1.5% of UK dogs): Cavalier meets Poodle!",
+    "spotTip": "Look for a small, cuddly puppy-faced dog with soft, wavy or curly fur.",
+    "traits": {
+      "colors": ["gold", "brown", "white", "black"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 3,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "labradoodle",
+    "slug": "labradoodle",
+    "name": "Labradoodle",
+    "group": "Crossbreed",
+    "rarity": "Common",
+    "size": "Large",
+    "points": 10,
+    "funFact": "The original designer Poodle mix (1.3% of UK dogs), combining Labrador and Poodle!",
+    "spotTip": "Spot a bouncy, friendly medium-or-large dog with wavy or shaggy curls.",
+    "traits": {
+      "colors": ["gold", "brown", "black", "white"],
+      "ears": "floppy",
+      "coat": "curly",
+      "body": "sturdy"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 4
+    }
+  },
+  {
+    "id": "lurcher",
+    "slug": "lurcher",
+    "name": "Lurcher",
+    "group": "Crossbreed",
+    "rarity": "Common",
+    "size": "Large",
+    "points": 15,
+    "funFact": "Ranked 4th among UK named crossbreeds! A speedy sighthound crossed with a working breed.",
+    "spotTip": "Look for a slim, long-legged hound with either a smooth or scruffy coat.",
+    "traits": {
+      "colors": ["grey", "brown", "black", "white"],
+      "ears": "floppy",
+      "coat": "wiry",
+      "body": "sleek"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  },
+  {
+    "id": "supermutt-mixed-breed",
+    "slug": "supermutt-mixed-breed",
+    "name": "Supermutt (Mixed Breed)",
+    "group": "Crossbreed",
+    "rarity": "Common",
+    "size": "Medium",
+    "points": 10,
+    "funFact": "Around 10% of all UK dogs are wonderful, one-of-a-kind mixed-breed Supermutts!",
+    "spotTip": "Spot a unique, mixed-breed dog — no two Supermutts ever look quite the same!",
+    "traits": {
+      "colors": ["brown", "black", "gold", "white"],
+      "ears": "floppy",
+      "coat": "short",
+      "body": "compact"
+    },
+    "defaultRatings": {
+      "friendliness": 5,
+      "energy": 4,
+      "fluffiness": 2
+    }
+  }
+]

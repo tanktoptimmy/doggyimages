@@ -1,0 +1,1011 @@
+{
+  "bracco-italiano": {
+    "score": 100,
+    "reason": "The image accurately depicts a Bracco Italiano with its characteristic tall stature, short coat, long floppy ears, serious facial expression, and white and brown spotted coloring."
+  },
+  "brittany": {
+    "score": 100,
+    "reason": "The AI generated image perfectly captures the compact, medium-sized build, white and orange patchy coat, floppy ears, and distinctive features of a Brittany dog breed.",
+    "scoredRegen": true
+  },
+  "braque-d-auvergne": {
+    "score": 100,
+    "reason": "The image perfectly captures the Braque D'Auvergne with its characteristic black and white speckled coat, sleek athletic build, and floppy ears."
+  },
+  "barbet": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Barbet with its signature curly coat, floppy ears, sturdy build, and characteristic beard."
+  },
+  "german-shorthaired-pointer": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a German Shorthaired Pointer with its characteristic liver-brown roan coat, athletic build, floppy ears, and short fur."
+  },
+  "english-setter": {
+    "score": 95,
+    "reason": "The image accurately depicts an English Setter with correct coloration, silky feathered ears, speckled coat, and sleek build."
+  },
+  "gordon-setter": {
+    "score": 100,
+    "reason": "The AI image accurately depicts a Gordon Setter with its signature shiny black and rich tan coat, long silky ears, and sturdy build."
+  },
+  "german-longhaired-pointer": {
+    "score": 95,
+    "reason": "The image accurately depicts a German Longhaired Pointer with the correct brown head, floppy feathered ears, and a spotted roan coat matching the breed standard."
+  },
+  "hungarian-vizsla": {
+    "score": 95,
+    "reason": "The image accurately depicts a Hungarian Vizsla with the correct golden-brown coat, matching brown nose, floppy ears, and sleek build."
+  },
+  "german-wirehaired-pointer": {
+    "score": 100,
+    "reason": "The image perfectly depicts a German Wirehaired Pointer with characteristic wiry coat, scruffy beard, floppy ears, and roan coloration."
+  },
+  "hungarian-wire-haired-vizsla": {
+    "score": 100,
+    "reason": "The generated image perfectly depicts a Hungarian Wire Haired Vizsla with its characteristic golden-brown wiry coat, floppy ears, and distinctive scruffy beard."
+  },
+  "irish-red-and-white-setter": {
+    "score": 100,
+    "reason": "The generated image perfectly depicts an Irish Red and White Setter with accurate coloring, silky ears, and appropriate coat texture."
+  },
+  "korthals-griffon": {
+    "score": 100,
+    "reason": "The generated image accurately captures all key traits of a Korthals Griffon, including the grey-and-brown wiry coat, shaggy beard, sturdy build, and characteristic floppy ears."
+  },
+  "irish-setter": {
+    "score": 95,
+    "reason": "The image accurately depicts an Irish Setter with its characteristic chestnut-red coat, silky feathered ears, and sleek build.",
+    "scoredRegen": true
+  },
+  "italian-spinone": {
+    "score": 95,
+    "reason": "The generated image accurately depicts an Italian Spinone with its characteristic wiry coat, bushy moustache, floppy ears, and appropriate brown and white coloration."
+  },
+  "lagotto-romagnolo": {
+    "score": 100,
+    "reason": "The image perfectly captures the Lagotto Romagnolo with its characteristic curly brown and white coat, floppy ears, and compact, teddy-bear appearance."
+  },
+  "large-munsterlander": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Large Munsterlander with its characteristic black and white roan coat, floppy ears, and sturdy build."
+  },
+  "pointer": {
+    "score": 95,
+    "reason": "The image accurately depicts a Pointer with its characteristic short coat, floppy ears, speckled markings, and sleek athletic build."
+  },
+  "portuguese-pointer": {
+    "score": 95,
+    "reason": "The image accurately depicts a Portuguese Pointer with its characteristic golden-brown coat, short fur, floppy ears, and compact build."
+  },
+  "retriever-curly-coated": {
+    "score": 100,
+    "reason": "The image accurately depicts a Curly Coated Retriever with its characteristic black coat of tight, crisp curls, floppy ears, and sturdy build.",
+    "scoredRegen": true
+  },
+  "retriever-chesapeake-bay": {
+    "score": 100,
+    "reason": "The image perfectly captures the Chesapeake Bay Retriever with its characteristic brown wavy coat, sturdy build, floppy ears, and amber eyes.",
+    "scoredRegen": true
+  },
+  "retriever-flat-coated": {
+    "score": 98,
+    "reason": "The generated image depicts a Flat-Coated Retriever with exceptional accuracy, showing the correct glossy black coat, distinctive head shape, floppy ears, and feathered tail.",
+    "scoredRegen": true
+  },
+  "retriever-golden": {
+    "score": 98,
+    "reason": "The image accurately depicts a Golden Retriever with its characteristic cream-to-gold coat, friendly expression, floppy ears, and sturdy build."
+  },
+  "retriever-labrador": {
+    "score": 100,
+    "reason": "The image perfectly depicts a yellow Labrador Retriever with all the correct physical traits including short golden coat, sturdy body, floppy ears, and characteristic otter tail.",
+    "scoredRegen": true
+  },
+  "retriever-nova-scotia-duck-tolling": {
+    "score": 95,
+    "reason": "The image exceptionally captures the Nova Scotia Duck Tolling Retriever breed with its correct red-gold coat, characteristic white blaze and chest markings, floppy ears, and appropriate compact build."
+  },
+  "slovakian-rough-haired-pointer": {
+    "score": 95,
+    "reason": "The image accurately depicts a Slovakian Rough Haired Pointer with its characteristic silver-grey wiry coat, scruffy beard, and floppy ears."
+  },
+  "small-munsterlander": {
+    "score": 98,
+    "reason": "The generated image accurately captures all key traits of a Small Munsterlander, including the distinctive brown-and-white spotted coat, silky feathered ears, and compact build.",
+    "scoredRegen": true
+  },
+  "spaniel-american-cocker": {
+    "score": 95,
+    "reason": "The AI image accurately depicts an American Cocker Spaniel with its characteristic black and tan coat, silky ears, and compact build.",
+    "scoredRegen": true
+  },
+  "spaniel-american-water": {
+    "score": 95,
+    "reason": "The AI image accurately depicts an American Water Spaniel with its characteristic chocolate-brown coloration, medium-sized compact body, floppy ears, and tight curly coat."
+  },
+  "spaniel-clumber": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Clumber Spaniel with the correct heavy build, white and lemon markings, fluffy coat, and characteristic floppy ears."
+  },
+  "spaniel-field": {
+    "score": 95,
+    "reason": "The image accurately depicts a Field Spaniel with a solid brown coat, long silky ears, and a compact body that matches the reference photo very closely.",
+    "scoredRegen": true
+  },
+  "spaniel-irish-water": {
+    "score": 95,
+    "reason": "The image successfully captures the liver-brown color, curly coat, floppy ears, and signature topknot of the Irish Water Spaniel."
+  },
+  "spaniel-english-springer": {
+    "score": 100,
+    "reason": "The generated image accurately captures all key features of an English Springer Spaniel, including the distinctive brown-and-white coloration, silky floppy ears, and medium fluffy coat."
+  },
+  "spaniel-sussex": {
+    "score": 95,
+    "reason": "The image accurately depicts a Sussex Spaniel with its characteristic golden-liver coat, wavy fur, silky ears, and long-low body structure.",
+    "scoredRegen": true
+  },
+  "spaniel-welsh-springer": {
+    "score": 100,
+    "reason": "The image accurately depicts a Welsh Springer Spaniel with its characteristic rich red-brown and white markings, silky feathered ears, and fluffy coat."
+  },
+  "spanish-water-dog": {
+    "score": 95,
+    "reason": "Image 1 depicts a Spanish Water Dog with high accuracy, featuring the correct curly woolly coat, black and white coloration, floppy ears, and compact build matching the reference.",
+    "scoredRegen": true
+  },
+  "spaniel-cocker": {
+    "score": 95,
+    "reason": "The image successfully depicts a Cocker Spaniel with its characteristic long, silky ears, compact body, and joyful expression while running through the woods."
+  },
+  "weimaraner": {
+    "score": 95,
+    "reason": "The image accurately depicts a Weimaraner with its characteristic sleek grey coat, floppy ears, and pale amber eyes."
+  },
+  "afghan-hound": {
+    "score": 98,
+    "reason": "The image excellently captures the majestic stance, distinctive long silky coat, correct coloration, and characteristic regal head of an Afghan Hound.",
+    "scoredRegen": true
+  },
+  "basenji": {
+    "score": 100,
+    "reason": "The image accurately depicts a Basenji with its characteristic red and white coat, sleek build, pointy erect ears, and tightly curled tail on the beach.",
+    "scoredRegen": true
+  },
+  "azawakh": {
+    "score": 95,
+    "reason": "The image accurately depicts an Azawakh with its signature tall, slender hound build, short coat, floppy ears, and characteristic golden-brown and white markings.",
+    "scoredRegen": true
+  },
+  "basset-fauve-de-bretagne": {
+    "score": 95,
+    "reason": "The generated image accurately captures the Basset Fauve De Bretagne with its characteristic golden-brown wiry coat, scruffy texture, and long floppy ears."
+  },
+  "basset-bleu-de-gascogne": {
+    "score": 95,
+    "reason": "The image accurately captures the characteristic speckled blue-grey coat, long floppy ears, and overall facial structure of a Basset Bleu de Gascogne, though it primarily shows a close-up portrait rather than the full low-slung body."
+  },
+  "basset-hound": {
+    "score": 100,
+    "reason": "The generated image perfectly captures the Basset Hound breed with its characteristic low-slung heavy body, massive floppy ears, wrinkly legs, and tricolor markings.",
+    "scoredRegen": true
+  },
+  "basset-griffon-vendeen-grand": {
+    "score": 95,
+    "reason": "The image accurately depicts a Basset Griffon Vendeen with characteristic wiry coat, long floppy ears, beard, and correct coloring."
+  },
+  "bavarian-mountain-hound": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Bavarian Mountain Hound with the correct reddish-brown coat, dark mask, floppy ears, and sleek build.",
+    "scoredRegen": true
+  },
+  "basset-griffon-vendeen-petit": {
+    "score": 95,
+    "reason": "The image excellently captures the Petit Basset Griffon Vendeen with its characteristic scruffy wire coat, long floppy ears, white and brown coloration, and low-slung body."
+  },
+  "black-and-tan-coonhound": {
+    "score": 95,
+    "reason": "The image accurately depicts a Black & Tan Coonhound with its characteristic black and tan coloration, long velvety floppy ears, and sturdy build."
+  },
+  "beagle": {
+    "score": 98,
+    "reason": "The image accurately depicts a Beagle puppy with correct tricolour markings, floppy ears, compact body, and white-tipped tail."
+  },
+  "bloodhound": {
+    "score": 100,
+    "reason": "The image accurately depicts a Bloodhound with its characteristic wrinkled face, huge drooping ears, short brown and black coat, and sturdy build."
+  },
+  "dachshund-long-haired": {
+    "score": 95,
+    "reason": "The image accurately depicts a long-haired Dachshund with characteristic long and low body proportions, silky feathered ears, and a correct black and tan coloration."
+  },
+  "cirneco-dell-etna": {
+    "score": 100,
+    "reason": "Image 1 accurately depicts a Cirneco Dell'Etna with its distinctive tan coat, large erect pointy ears, and sleek hound build."
+  },
+  "dachshund-miniature-long-haired": {
+    "score": 100,
+    "reason": "The image perfectly depicts a long-haired miniature dachshund with correct coloring, silky long ears, and fluffy coat matching the breed standard."
+  },
+  "dachshund-miniature-smooth-haired": {
+    "score": 100,
+    "reason": "The image perfectly depicts a smooth-haired Dachshund with characteristic floppy ears, short shiny coat, and correct black-and-tan coloration on a low-slung body."
+  },
+  "borzoi": {
+    "score": 95,
+    "reason": "The image accurately depicts a Borzoi with its characteristic long, narrow snout, silky fur, floppy ears, and appropriate coloration."
+  },
+  "dachshund-miniature-wire-haired": {
+    "score": 100,
+    "reason": "The image accurately depicts a Miniature Wire Haired Dachshund with its characteristic wiry coat, fuzzy beard, floppy ears, and appropriate coloration."
+  },
+  "dachshund-smooth-haired": {
+    "score": 95,
+    "reason": "The image accurately depicts a smooth-haired Dachshund with the correct black and tan coloration, long body, short legs, and floppy ears."
+  },
+  "dachshund-wire-haired": {
+    "score": 100,
+    "reason": "The image accurately depicts a wire-haired dachshund with correct colors, wiry coat, floppy ears, and characteristic facial features."
+  },
+  "deerhound": {
+    "score": 100,
+    "reason": "The image accurately portrays a Deerhound with its characteristic grey wiry coat, floppy ears, and sighthound build next to a wooden fence."
+  },
+  "finnish-spitz": {
+    "score": 100,
+    "reason": "The image accurately depicts a Finnish Spitz with its signature bright-orange coat, pointy ears, compact body, and plumed tail."
+  },
+  "grand-bleu-de-gascogne": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Grand Bleu De Gascogne with its characteristic blue-speckled coat, tan eyebrows, and huge floppy ears."
+  },
+  "greyhound": {
+    "score": 95,
+    "reason": "The AI-generated image excellently captures the sleek body, narrow head, short coat, and distinct greyhound proportions with high visual fidelity."
+  },
+  "foxhound": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a strong, muscular tricolour Foxhound with the correct coat, floppy ears, and sturdy build.",
+    "scoredRegen": true
+  },
+  "griffon-fauve-de-bretagne": {
+    "score": 95,
+    "reason": "The image accurately depicts a Griffon Fauve De Bretagne with its characteristic scruffy golden-brown coat, sturdy build, and floppy ears."
+  },
+  "harrier": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Harrier with the correct tricolor coat, floppy ears, and sturdy hound build closely matching the reference."
+  },
+  "hamiltonstovare": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Hamiltonstovare with the correct tricolour coat, floppy ears, and sleek hound build."
+  },
+  "irish-wolfhound": {
+    "score": 100,
+    "reason": "The image accurately depicts an Irish Wolfhound with its characteristic grey wiry coat, floppy ears, and gentle bushy facial features."
+  },
+  "ibizan-hound": {
+    "score": 98,
+    "reason": "The AI generated an exceptionally accurate Ibizan Hound with the correct red-and-white coloration, slender build, and characteristic giant upright ears."
+  },
+  "pharaoh-hound": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a Pharaoh Hound with the characteristic chestnut-tan coat, sleek athletic build, and upright pointed ears."
+  },
+  "norwegian-elkhound": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Norwegian Elkhound with its characteristic wolf-grey coat, pointy ears, compact build, and tightly curled tail."
+  },
+  "otterhound": {
+    "score": 95,
+    "reason": "The image accurately depicts an Otterhound with its characteristic wiry scruffy coat, long floppy ears, and distinctive beard in fitting colors."
+  },
+  "polish-hunting-dog-imp": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a medium-large, black-and-tan hound with floppy ears, short coat, and sturdy build, closely matching the traits of a Polish Hunting Dog.",
+    "scoredRegen": true
+  },
+  "rhodesian-ridgeback": {
+    "score": 95,
+    "reason": "The image accurately depicts a Rhodesian Ridgeback with the correct golden-red coat color, muscular build, and floppy ears, though the signature ridge on the back is not clearly visible from this frontal angle.",
+    "scoredRegen": true
+  },
+  "saluki": {
+    "score": 95,
+    "reason": "The image excellently depicts a Saluki with its characteristic sleek body, elegant posture, long feathered ears, and curved tail.",
+    "scoredRegen": true
+  },
+  "sloughi": {
+    "score": 100,
+    "reason": "The image perfectly captures the tall, slim fawn build, characteristic dark mask, short coat, and floppy ears of a Sloughi.",
+    "scoredRegen": true
+  },
+  "portuguese-podengo": {
+    "score": 95,
+    "reason": "The generated image accurately captures the Portuguese Podengo breed with its characteristic wirehaired coat, upright ears, color pattern, and alert expression.",
+    "scoredRegen": true
+  },
+  "whippet": {
+    "score": 95,
+    "reason": "The image accurately depicts a Whippet with its characteristic sleek, slender build, deep chest, tucked tummy, short coat, and floppy rose ears."
+  },
+  "anatolian-shepherd-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts an Anatolian Shepherd Dog with the characteristic fawn coat, black mask, sturdy build, and proper ear shape."
+  },
+  "australian-cattle-dog": {
+    "score": 98,
+    "reason": "The image excellently captures the Australian Cattle Dog with accurate blue-mottled coat coloring, distinctive facial markings, compact body, and erect pointy ears."
+  },
+  "australian-shepherd": {
+    "score": 100,
+    "reason": "The image depicts an Australian Shepherd with high accuracy, featuring the classic blue merle coat, correct facial markings, floppy ears, and fluffy texture matching the expected traits."
+  },
+  "belgian-shepherd-dog-groenendael": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Belgian Shepherd Dog (Groenendael) with its characteristic jet-black coat, pointy ears, and fluffy ruff."
+  },
+  "bearded-collie": {
+    "score": 95,
+    "reason": "The AI-generated image accurately depicts a Bearded Collie with its characteristic shaggy grey and white coat, sturdy herding build, and floppy ears.",
+    "scoredRegen": true
+  },
+  "belgian-shepherd-dog-laekenois": {
+    "score": 100,
+    "reason": "The image accurately depicts a Belgian Shepherd Dog (Laekenois) with its characteristic pointy ears, rough wiry coat, and fawn coloration.",
+    "scoredRegen": true
+  },
+  "beauceron": {
+    "score": 95,
+    "reason": "The image accurately depicts a Beauceron with the correct black-and-tan coloration, sturdy build, short coat, and natural floppy ears."
+  },
+  "belgian-shepherd-dog-tervueren": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Belgian Shepherd Dog (Tervueren) with its characteristic fluffy fawn coat, black mask, pointy ears, and elegant build.",
+    "scoredRegen": true
+  },
+  "belgian-shepherd-dog-malinois": {
+    "score": 100,
+    "reason": "The AI image accurately depicts a Belgian Malinois with the correct fawn short coat, distinct black mask, upright ears, and sleek athletic build.",
+    "scoredRegen": true
+  },
+  "bergamasco": {
+    "score": 100,
+    "reason": "The image perfectly captures the characteristic long, flat, corded mats of grey and black fur and sturdy build of a Bergamasco sheepdog.",
+    "scoredRegen": true
+  },
+  "border-collie": {
+    "score": 95,
+    "reason": "The image accurately depicts a Border Collie with correct coloring, fluffy coat, and characteristic facial markings."
+  },
+  "briard": {
+    "score": 95,
+    "reason": "The image accurately depicts a Briard with its characteristic shaggy coat, beard, and floppy ears, closely matching the breed standard."
+  },
+  "collie-rough": {
+    "score": 95,
+    "reason": "Image 1 depicts a rough collie with exceptional accuracy, showing the correct sable and white coloration, fluffy coat, and characteristic facial structure.",
+    "scoredRegen": true
+  },
+  "collie-smooth": {
+    "score": 95,
+    "reason": "The image accurately depicts a smooth collie with the correct tricolor coat, smooth texture, wedge head, and characteristic ear set.",
+    "scoredRegen": true
+  },
+  "catalan-sheepdog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Catalan Sheepdog with its characteristic shaggy coat, distinct mustache, floppy ears, and appropriate coloration."
+  },
+  "estrela-mountain-dog": {
+    "score": 95,
+    "reason": "The AI image accurately depicts an Estrela Mountain Dog with its characteristic massive frame, fluffy coat, dark mask, and curved tail matching the reference photo well."
+  },
+  "german-shepherd-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts a German Shepherd Dog with correct coloring, upright pointy ears, and a sturdy body."
+  },
+  "hungarian-kuvasz": {
+    "score": 95,
+    "reason": "The image accurately depicts a Hungarian Kuvasz with its characteristic pure-white coat, sturdy build, and floppy ears, closely matching the reference photo."
+  },
+  "finnish-lapphund": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Finnish Lapphund with correct coloring, fluffy coat, pointy ears, and characteristic smiling expression."
+  },
+  "hungarian-mudi": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Hungarian Mudi with its characteristic pointy ears, curly black coat, and compact medium build.",
+    "scoredRegen": true
+  },
+  "hungarian-puli": {
+    "score": 95,
+    "reason": "The image accurately depicts a Hungarian Puli with its characteristic black corded dreadlock coat, correct medium build, and floppy ears.",
+    "scoredRegen": true
+  },
+  "icelandic-sheepdog": {
+    "score": 95,
+    "reason": "The image excellently captures an Icelandic Sheepdog with its distinctive foxy face, pointy ears, fluffy coat, and correct coloration."
+  },
+  "hungarian-pumi": {
+    "score": 95,
+    "reason": "The image accurately captures the Hungarian Pumi with its characteristic grey curly coat, compact body, and distinct semi-erect folded ears.",
+    "scoredRegen": true
+  },
+  "komondor": {
+    "score": 95,
+    "reason": "The image accurately depicts a Komondor with its characteristic heavy white corded coat resembling a mop and correct physical proportions.",
+    "scoredRegen": true
+  },
+  "maremma-sheepdog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Maremma Sheepdog with its characteristic white coat, sturdy build, and floppy ears."
+  },
+  "lancashire-heeler": {
+    "score": 95,
+    "reason": "The image accurately depicts a Lancashire Heeler with correct black-and-tan coloration, erect bat-like ears, and short coat, though the low-to-the-ground body build is partially obscured by the close-up framing."
+  },
+  "miniature-american-shepherd": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Miniature American Shepherd with correct tri-color markings, floppy ears, and fluffy coat."
+  },
+  "norwegian-buhund": {
+    "score": 95,
+    "reason": "Image 1 accurately portrays a Norwegian Buhund with its correct wheaten coat color, pointy ears, compact spitz body, and characteristic tightly curled tail.",
+    "scoredRegen": true
+  },
+  "old-english-sheepdog": {
+    "score": 95,
+    "reason": "The generated image accurately depicts an Old English Sheepdog with correct grey-and-white coloring, fluffy coat, floppy ears, and characteristic hair falling over the eyes."
+  },
+  "picardy-sheepdog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Picardy Sheepdog with its characteristic scruffy wiry coat, upright pointy ears, and fawn-and-grey coloration."
+  },
+  "polish-lowland-sheepdog": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Polish Lowland Sheepdog with its characteristic shaggy coat, floppy ears, and distinctive long fringe over the eyes.",
+    "scoredRegen": true
+  },
+  "pyrenean-mountain-dog": {
+    "score": 100,
+    "reason": "Image 1 accurately depicts a Pyrenean Mountain Dog with its characteristic massive, fluffy white coat, sturdy build, and calm expression matching the reference photo."
+  },
+  "samoyed": {
+    "score": 100,
+    "reason": "The generated image perfectly depicts a Samoyed with its signature snowy-white fluffy coat, pointy ears, sturdy build, and characteristic happy expression.",
+    "scoredRegen": true
+  },
+  "pyrenean-sheepdog-long-haired": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Pyrenean Sheepdog with the correct shaggy coat, coloration, and expressive features matching the reference breed."
+  },
+  "pyrenean-sheepdog-smooth-faced": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Pyrenean Sheepdog with the correct smooth face, pointy ears, brindle/grey coloration, and medium-sized agile build.",
+    "scoredRegen": true
+  },
+  "swedish-lapphund": {
+    "score": 100,
+    "reason": "The image accurately portrays a Swedish Lapphund with its distinctive all-black fluffy coat, pointy ears, and curled tail matching the reference photo."
+  },
+  "shetland-sheepdog": {
+    "score": 98,
+    "reason": "The image accurately depicts a Shetland Sheepdog with correct colors, fluffy coat, compact body, and characteristic tipped ears.",
+    "scoredRegen": true
+  },
+  "swedish-vallhund": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a Swedish Vallhund with correct wolf-grey coloring, pointy ears, short coat, and a happy expression matching the breed's characteristics."
+  },
+  "turkish-kangal-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Turkish Kangal Dog with its characteristic fawn-coloured coat, prominent black mask, floppy ears, and tightly curled tail."
+  },
+  "welsh-corgi-cardigan": {
+    "score": 100,
+    "reason": "The image accurately depicts a Cardigan Welsh Corgi with its characteristic long body, short legs, large bat ears, tri-color coat, and long bushy tail."
+  },
+  "welsh-corgi-pembroke": {
+    "score": 100,
+    "reason": "The image accurately depicts a Pembroke Welsh Corgi with correct coat colors, upright pointy ears, and signature facial features."
+  },
+  "airedale-terrier": {
+    "score": 100,
+    "reason": "The generated image accurately depicts an Airedale Terrier with correct coloration, wiry coat, folded ears, and sturdy build.",
+    "scoredRegen": true
+  },
+  "white-swiss-shepherd-dog": {
+    "score": 100,
+    "reason": "Image 1 perfectly depicts a White Swiss Shepherd Dog with its characteristic pure white coat, sturdy build, and tall upright pointy ears."
+  },
+  "australian-terrier": {
+    "score": 100,
+    "reason": "The AI generated image accurately depicts an Australian Terrier with correct blue-and-tan coloration, wiry coat texture, and pointy upright ears."
+  },
+  "bedlington-terrier": {
+    "score": 95,
+    "reason": "The image accurately depicts a Bedlington Terrier with its characteristic lamb-like appearance, domed head, curly coat, and tassel-tipped ears, closely matching the reference photo.",
+    "scoredRegen": true
+  },
+  "border-terrier": {
+    "score": 100,
+    "reason": "The image accurately depicts a Border Terrier with its characteristic grizzle-and-tan wiry coat, small V-shaped drop ears, and distinctive otter-like head."
+  },
+  "bull-terrier-miniature": {
+    "score": 100,
+    "reason": "The image accurately depicts a Miniature Bull Terrier with its characteristic egg-shaped head, pointy ears, compact muscular body, and correct tri-color markings."
+  },
+  "bull-terrier": {
+    "score": 100,
+    "reason": "The AI-generated image perfectly depicts a Bull Terrier with its characteristic egg-shaped head, pointy ears, muscular build, and short white coat.",
+    "scoredRegen": true
+  },
+  "cairn-terrier": {
+    "score": 100,
+    "reason": "The image accurately depicts a Cairn Terrier with its signature shaggy wiry coat, pointy ears, compact body, and brindle coloration.",
+    "scoredRegen": true
+  },
+  "cesky-terrier": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Cesky Terrier with the correct grey-blue coloring, floppy ears, long and low body shape, and characteristic terrier furnishings and beard.",
+    "scoredRegen": true
+  },
+  "fox-terrier-smooth": {
+    "score": 95,
+    "reason": "The image accurately depicts a smooth Fox Terrier with correct short coat, white and black markings, and athletic build closely matching the reference.",
+    "scoredRegen": true
+  },
+  "dandie-dinmont-terrier": {
+    "score": 95,
+    "reason": "The image accurately captures the Dandie Dinmont Terrier's signature long and low body, floppy ears, fluffy coat, and distinct white topknot.",
+    "scoredRegen": true
+  },
+  "fox-terrier-wire": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Wire Fox Terrier with the correct wiry coat, characteristic bearded face, V-shaped folded ears, and white-and-tan coloration.",
+    "scoredRegen": true
+  },
+  "glen-of-imaal-terrier": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Glen of Imaal Terrier with its characteristic low-slung, sturdy body, wiry coat, scruffy beard, and floppy ears, closely matching the reference image."
+  },
+  "jack-russell-terrier": {
+    "score": 100,
+    "reason": "Image 1 accurately depicts a Jack Russell Terrier with correct coloration, floppy ears, short coat, and compact body proportions matching the breed traits."
+  },
+  "irish-terrier": {
+    "score": 100,
+    "reason": "The image perfectly depicts an Irish Terrier with its characteristic racy, bright-red wiry coat, neat folded ears, distinctive beard, and sleek athletic build.",
+    "scoredRegen": true
+  },
+  "lakeland-terrier": {
+    "score": 95,
+    "reason": "The image accurately depicts a Lakeland Terrier with the correct wiry coat texture, characteristic black and tan coloration, and appropriate facial features."
+  },
+  "manchester-terrier": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Manchester Terrier with the correct black-and-tan coloration, sleek coat, and characteristic folded ears."
+  },
+  "kerry-blue-terrier": {
+    "score": 95,
+    "reason": "The image accurately depicts a Kerry Blue Terrier with its characteristic blue-grey curly coat, bearded muzzle, and folded ears in a natural setting."
+  },
+  "norfolk-terrier": {
+    "score": 100,
+    "reason": "The generated image perfectly depicts a Norfolk Terrier with its characteristic wiry coat, drop ears, and compact body."
+  },
+  "norwich-terrier": {
+    "score": 100,
+    "reason": "The AI-generated image accurately depicts a Norwich Terrier with its characteristic foxy face, upright pointy ears, wiry coat, and correct colors.",
+    "scoredRegen": true
+  },
+  "parson-russell-terrier": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Parson Russell Terrier with correct coloration, folded ears, and smooth short coat resembling the breed's standard characteristics."
+  },
+  "sealyham-terrier": {
+    "score": 95,
+    "reason": "Image 1 depicts a Sealyham Terrier with high accuracy, featuring the correct low and sturdy white body, wiry coat, floppy ears, and characteristic beard and furnishings.",
+    "scoredRegen": true
+  },
+  "scottish-terrier": {
+    "score": 100,
+    "reason": "The image accurately depicts a Scottish Terrier with all key traits including the low-slung body, solid black wiry coat, distinctive beard, and erect pointy ears.",
+    "scoredRegen": true
+  },
+  "welsh-terrier": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Welsh Terrier with the characteristic black-and-tan coloration, wiry coat, neat beard, and floppy V-shaped ears."
+  },
+  "skye-terrier": {
+    "score": 95,
+    "reason": "The image accurately depicts a Skye Terrier with its characteristic long, low body, grey coat, and distinct feathered bat ears.",
+    "scoredRegen": true
+  },
+  "staffordshire-bull-terrier": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Staffordshire Bull Terrier with the correct short coat, sturdy build, distinctive head shape, and characteristic rose ears and color markings."
+  },
+  "soft-coated-wheaten-terrier": {
+    "score": 95,
+    "reason": "Image 1 is an exceptionally accurate depiction of a Soft Coated Wheaten Terrier, capturing its characteristic golden-wheaten coat color, fluffy texture, floppy ears, and typical facial furnishings.",
+    "scoredRegen": true
+  },
+  "west-highland-white-terrier": {
+    "score": 100,
+    "reason": "The image accurately depicts a West Highland White Terrier with all the correct physical traits including snowy-white coloration, pointy ears, wiry coat, and compact body."
+  },
+  "bichon-frise": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Bichon Frise with its fluffy white curly coat, compact body, and characteristic floppy ears."
+  },
+  "affenpinscher": {
+    "score": 95,
+    "reason": "The generated image accurately depicts an Affenpinscher with its characteristic scruffy black coat, compact build, pointed ears, and distinctive monkey-like bearded facial expression.",
+    "scoredRegen": true
+  },
+  "australian-silky-terrier": {
+    "score": 95,
+    "reason": "The image accurately depicts an Australian Silky Terrier with correct coloration, pointy ears, and silky coat texture, closely matching the reference."
+  },
+  "bolognese": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a small, pure-white fluffy dog with dark eyes and floppy ears, closely matching the Bolognese breed characteristics and reference photo."
+  },
+  "cavalier-king-charles-spaniel": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a Blenheim Cavalier King Charles Spaniel with correct colors, markings, big dark eyes, and long silky ears."
+  },
+  "chihuahua-smooth-coat": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a smooth-coat Chihuahua with characteristic large upright bat ears, short gold and white coat, and compact body proportions."
+  },
+  "chihuahua-long-coat": {
+    "score": 100,
+    "reason": "Image 1 is an exceptionally accurate depiction of a long-coat Chihuahua featuring all correct anatomical traits, colors, bat ears, and fluffy coat."
+  },
+  "coton-de-tulear": {
+    "score": 95,
+    "reason": "The image accurately depicts a small, fluffy white dog with floppy ears and a dark nose, strongly resembling a Coton De Tulear."
+  },
+  "chinese-crested": {
+    "score": 95,
+    "reason": "The image accurately depicts a hairless Chinese Crested dog with correct breed features, including the signature crest, tufted paws, and bat-like ears, though the spotted markings are slightly more pronounced than average.",
+    "scoredRegen": true
+  },
+  "english-toy-terrier-black-and-tan": {
+    "score": 95,
+    "reason": "The AI image accurately depicts an English Toy Terrier with the correct black-and-tan coloration, sleek coat, and signature upright candle-flame ears.",
+    "scoredRegen": true
+  },
+  "griffon-bruxellois": {
+    "score": 98,
+    "reason": "The image excellently depicts a Griffon Bruxellois with accurate black and brown coloration, wiry coat, flat face, big round eyes, and floppy ears."
+  },
+  "italian-greyhound": {
+    "score": 95,
+    "reason": "The image accurately depicts an Italian Greyhound with the correct grey coat color, sleek body, floppy ears, and delicate proportions.",
+    "scoredRegen": true
+  },
+  "havanese": {
+    "score": 95,
+    "reason": "The image accurately depicts a Havanese dog with fluffy coat, characteristic coloring, silky ears, and a plumed tail curled over the back."
+  },
+  "japanese-chin": {
+    "score": 100,
+    "reason": "The image accurately depicts a Japanese Chin with the correct black-and-white coloration, flat face, silky ears, fluffy coat, and compact body.",
+    "scoredRegen": true
+  },
+  "king-charles-spaniel": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a King Charles Spaniel (or close relative Cavalier) featuring the correct tricolor pattern, silky long ears, and fluffy coat."
+  },
+  "lowchen-little-lion-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Lowchen with the characteristic lion clip, tufted tail, fluffy coat, and appropriate coloration, closely matching the reference image.",
+    "scoredRegen": true
+  },
+  "maltese": {
+    "score": 95,
+    "reason": "The image accurately depicts a Maltese with its characteristic pure-white silky coat, compact body, and dark expressive eyes.",
+    "scoredRegen": true
+  },
+  "miniature-pinscher": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Miniature Pinscher with correct black-and-tan coloration, sleek coat, and upright pointy ears.",
+    "scoredRegen": true
+  },
+  "pomeranian": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Pomeranian with its characteristic fluffy coat, pointy ears, curled tail, and compact body."
+  },
+  "papillon": {
+    "score": 95,
+    "reason": "The image excellently depicts a Papillon with its signature oversized, butterfly-fringed bat ears, correct coloration, and fluffy, compact build."
+  },
+  "pekingese": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Pekingese with its characteristic flat face, dark mask, fluffy lion-like mane, and compact body."
+  },
+  "pug": {
+    "score": 100,
+    "reason": "The image perfectly captures a Pug with its characteristic fawn coat, black mask, floppy ears, and wrinkled squished face."
+  },
+  "yorkshire-terrier": {
+    "score": 95,
+    "reason": "The image depicts a Yorkshire Terrier with high accuracy, featuring correct grey and gold coloring, pointy ears, a cute topknot, and appropriate coat texture."
+  },
+  "russian-toy": {
+    "score": 95,
+    "reason": "The image successfully depicts a smooth-coated Russian Toy with the correct black and tan coloration, slender deer-like body, and characteristic large upright ears."
+  },
+  "akita": {
+    "score": 100,
+    "reason": "The image accurately depicts an Akita with its characteristic sturdy build, bear-like head, pointy ears, brindle and white coat, and tightly curled tail.",
+    "scoredRegen": true
+  },
+  "boston-terrier": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Boston Terrier with its characteristic black and white tuxedo coloration, flat face, upright bat ears, and short coat."
+  },
+  "canaan-dog": {
+    "score": 95,
+    "reason": "The AI-generated image accurately depicts a Canaan Dog with correct coat color, pointy ears, and a compact body, closely matching the reference photo.",
+    "scoredRegen": true
+  },
+  "bulldog": {
+    "score": 100,
+    "reason": "The image perfectly depicts an English Bulldog with its characteristic wide and stocky build, heavily wrinkled face, short legs, floppy ears, and appropriate brown and white coat coloring."
+  },
+  "chow-chow": {
+    "score": 95,
+    "reason": "The generated image accurately captures all key Chow Chow traits including the fluffy lion-like mane, sturdy build, pointy ears, and distinctive blue-black tongue."
+  },
+  "dalmatian": {
+    "score": 100,
+    "reason": "The image perfectly captures a Dalmatian with its signature white coat, distinct black spots, athletic build, and floppy ears."
+  },
+  "eurasier": {
+    "score": 95,
+    "reason": "The AI-generated image accurately depicts a Eurasier with its distinctive spitz features, thick grey and brown coat, pointy ears, and fluffy curled tail."
+  },
+  "german-spitz-klein": {
+    "score": 95,
+    "reason": "The image accurately depicts a German Spitz (Klein) with its characteristic foxy face, pointy ears, fluffy coat, tricolor pattern, and plumed tail curling over its back."
+  },
+  "french-bulldog": {
+    "score": 100,
+    "reason": "The image perfectly captures a French Bulldog with its characteristic bat ears, compact muscular body, flat face, and correct coat coloration."
+  },
+  "german-spitz-mittel": {
+    "score": 95,
+    "reason": "The image accurately depicts a German Spitz with its characteristic foxy face, pointy ears, fluffy coat, and curled tail in a permissible color variation."
+  },
+  "japanese-spitz": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a Japanese Spitz with its characteristic white fluffy coat, pointy ears, and compact foxy face."
+  },
+  "japanese-akita-inu": {
+    "score": 100,
+    "reason": "The generated image accurately depicts a Japanese Akita Inu with correct coloration, pointy ears, sturdy build, and characteristic foxy facial features."
+  },
+  "japanese-shiba-inu": {
+    "score": 95,
+    "reason": "The image accurately depicts a sesame-colored Japanese Shiba Inu with classic pointy ears, a curled tail, and correct facial features."
+  },
+  "keeshond": {
+    "score": 95,
+    "reason": "The image accurately depicts a Keeshond with its characteristic grey and black fluffy coat, pointy ears, and distinct facial markings."
+  },
+  "kooikerhondje": {
+    "score": 95,
+    "reason": "The image accurately depicts a Kooikerhondje with the characteristic red-and-white coat and distinctive black ear tips."
+  },
+  "korean-jindo": {
+    "score": 95,
+    "reason": "The image accurately depicts a Korean Jindo with characteristic spitz features including pointy ears, a curled tail, short coat, and typical coloration."
+  },
+  "lhasa-apso": {
+    "score": 95,
+    "reason": "The image accurately depicts a Lhasa Apso with its characteristic long, fluffy coat, distinct facial hair, floppy ears, and appropriate coloring in a natural setting.",
+    "scoredRegen": true
+  },
+  "poodle-miniature": {
+    "score": 98,
+    "reason": "The image accurately depicts a Miniature Poodle with correct black curly coat, floppy ears, and appropriate proportions.",
+    "scoredRegen": true
+  },
+  "miniature-schnauzer": {
+    "score": 100,
+    "reason": "The image perfectly captures a Miniature Schnauzer with its characteristic pepper-and-salt wiry coat, bushy eyebrows, and distinctive beard."
+  },
+  "poodle-toy": {
+    "score": 98,
+    "reason": "The image accurately depicts a Toy Poodle with its characteristic curly black coat, floppy ears, dark eyes, and typical grooming style surrounded by potted plants.",
+    "scoredRegen": true
+  },
+  "poodle-standard": {
+    "score": 100,
+    "reason": "The image perfectly depicts a standard poodle with accurate black curly coat, correct athletic proportions, and characteristic floppy ears.",
+    "scoredRegen": true
+  },
+  "schipperke": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Schipperke with its characteristic jet-black coat, pointy ears, and distinct foxy features."
+  },
+  "schnauzer": {
+    "score": 100,
+    "reason": "The generated image perfectly captures the pepper-and-salt coat, characteristic bushy beard, floppy ears, and sturdy build of a Schnauzer."
+  },
+  "shih-tzu": {
+    "score": 98,
+    "reason": "The image depicts a Shih Tzu exceptionally well with its accurate flat face, floppy ears, characteristic coat colors, and fluffy compact build."
+  },
+  "tibetan-spaniel": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Tibetan Spaniel with its characteristic feathered ears, plumed tail, compact body, and correct tri-color coat."
+  },
+  "shar-pei": {
+    "score": 100,
+    "reason": "The image accurately depicts a Shar Pei with all characteristic traits including the distinctive wrinkles, hippo-shaped muzzle, tiny ears, short coat, sturdy build, and correct color.",
+    "scoredRegen": true
+  },
+  "tibetan-terrier": {
+    "score": 95,
+    "reason": "Image 1 depicts a Tibetan Terrier very accurately, matching the medium shaggy build, floppy ears, fluffy textured coat, and typical coloration shown in the reference photo.",
+    "scoredRegen": true
+  },
+  "xoloitzcuintle-mexican-hairless-intermediate": {
+    "score": 95,
+    "reason": "The image accurately depicts a hairless dog with dark skin, prominent bat ears, and a sleek build characteristic of the Xoloitzcuintle breed."
+  },
+  "xoloitzcuintle-mexican-hairless-miniature": {
+    "score": 95,
+    "reason": "The image excellently captures the Xoloitzcuintle with its characteristic hairless skin, dark mottled coloration, sleek build, and large upright bat-like ears.",
+    "scoredRegen": true
+  },
+  "alaskan-malamute": {
+    "score": 100,
+    "reason": "The image accurately depicts an Alaskan Malamute with the correct sturdy build, fluffy grey-and-white coat, pointy ears, and plumed tail.",
+    "scoredRegen": true
+  },
+  "xoloitzcuintle-mexican-hairless-standard": {
+    "score": 100,
+    "reason": "The image accurately depicts a Xoloitzcuintle with the correct hairless coat, upright bat ears, sleek body, and appropriate dark coloring.",
+    "scoredRegen": true
+  },
+  "bernese-mountain-dog": {
+    "score": 100,
+    "reason": "The AI image accurately depicts a Bernese Mountain Dog with the correct tricolor coat, fluffy texture, floppy ears, and distinctive facial markings."
+  },
+  "bouvier-des-flandres": {
+    "score": 95,
+    "reason": "The image accurately depicts a Bouvier Des Flandres with its signature large, sturdy build, wiry scruffy coat, distinct beard and eyebrows, and correct coloration.",
+    "scoredRegen": true
+  },
+  "boxer": {
+    "score": 95,
+    "reason": "The image accurately depicts a Boxer with its characteristic fawn coat, dark mask, square muzzle, white chest markings, and athletic build."
+  },
+  "canadian-eskimo-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Canadian Eskimo Dog with its sturdy build, fluffy coat, pointy ears, curled tail, and appropriate coloration."
+  },
+  "bullmastiff": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a Bullmastiff with its characteristic fawn coat, dark black mask, sturdy and muscular build, and folded ears."
+  },
+  "dobermann": {
+    "score": 95,
+    "reason": "The image accurately depicts a Dobermann with correct black-and-tan coloration, sleek athletic body, short coat, and natural floppy ears.",
+    "scoredRegen": true
+  },
+  "dogue-de-bordeaux": {
+    "score": 95,
+    "reason": "The image excellently captures the characteristic massive, wrinkly head, jowls, and fawn coloration of a Dogue de Bordeaux with very high fidelity."
+  },
+  "entlebucher-mountain-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts an Entlebucher Mountain Dog with correct tricolour markings, short coat, sturdy build, and floppy ears."
+  },
+  "german-pinscher": {
+    "score": 95,
+    "reason": "The image accurately depicts a German Pinscher with the correct black-and-tan coloration, short coat, and characteristic folded ears."
+  },
+  "giant-schnauzer": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a Giant Schnauzer with correct salt-and-pepper coloration, wiry coat, characteristic beard, and floppy ears."
+  },
+  "hovawart": {
+    "score": 100,
+    "reason": "Image 1 depicts a Hovawart with exceptional accuracy, showing the correct black-and-gold coat, sturdy body, floppy ears, and long wavy fur matching the reference."
+  },
+  "great-swiss-mountain-dog": {
+    "score": 95,
+    "reason": "The generated image accurately depicts a Great Swiss Mountain Dog with correct tricolor markings, short coat, sturdy build, and typical floppy ears."
+  },
+  "great-dane": {
+    "score": 95,
+    "reason": "The image accurately depicts a Great Dane with its characteristic noble head, floppy ears, short coat, and sleek build, featuring a unique spotted brindle color variation."
+  },
+  "greenland-dog": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Greenland Dog with its powerful build, pointy ears, fluffy coat, and curled tail, closely matching the reference photo.",
+    "scoredRegen": true
+  },
+  "newfoundland": {
+    "score": 95,
+    "reason": "The image accurately depicts a Landseer Newfoundland dog with its characteristic black and white markings, sturdy build, and fluffy coat.",
+    "scoredRegen": true
+  },
+  "neapolitan-mastiff": {
+    "score": 100,
+    "reason": "The AI image accurately depicts a Neapolitan Mastiff with its characteristic massive blue-grey coat, heavy wrinkles, sturdy build, and floppy ears.",
+    "scoredRegen": true
+  },
+  "leonberger": {
+    "score": 100,
+    "reason": "The image perfectly captures a Leonberger with its distinct golden-brown coat, fluffy texture, sturdy build, and characteristic black face mask."
+  },
+  "mastiff": {
+    "score": 98,
+    "reason": "The image accurately depicts a massive Mastiff with the correct fawn coat, broad black mask, floppy ears, and heavy, sturdy build walking on a path."
+  },
+  "pyrenean-mastiff": {
+    "score": 95,
+    "reason": "Image 1 accurately depicts a Pyrenean Mastiff with its characteristic white coat, dark facial mask, sturdy build, and floppy ears.",
+    "scoredRegen": true
+  },
+  "rottweiler": {
+    "score": 95,
+    "reason": "The AI-generated image accurately depicts a Rottweiler with correct coloration, sturdy build, short coat, and characteristic tan markings above the eyes."
+  },
+  "portuguese-water-dog": {
+    "score": 95,
+    "reason": "The image accurately depicts a Portuguese Water Dog with its characteristic curly black coat, sturdy build, floppy ears, and typical tail shape.",
+    "scoredRegen": true
+  },
+  "st-bernard": {
+    "score": 95,
+    "reason": "The AI image accurately depicts a St. Bernard with its characteristic red-and-white coat, dark mask, sturdy build, and sad expression."
+  },
+  "tibetan-mastiff": {
+    "score": 95,
+    "reason": "The image exceptionally captures a Tibetan Mastiff with its characteristic lion-like mane, sturdy build, and proper black-and-tan coloration, though the tail is resting rather than curled over the back."
+  },
+  "siberian-husky": {
+    "score": 100,
+    "reason": "The AI-generated image accurately depicts a Siberian Husky with correct athletic build, grey-and-white coat, pointy ears, and bright blue eyes.",
+    "scoredRegen": true
+  },
+  "russian-black-terrier": {
+    "score": 95,
+    "reason": "The image accurately portrays a large, black, scruffy Russian Black Terrier with the correct wiry coat, beard, mustache, and floppy ears.",
+    "scoredRegen": true
+  },
+  "cavapoo": {
+    "score": 95,
+    "reason": "Image 1 depicts a Cavapoo with high accuracy, featuring the correct curly golden coat, floppy ears, and compact body proportions."
+  },
+  "yakutian-laika": {
+    "score": 95,
+    "reason": "The AI image accurately captures the Yakutian Laika with its characteristic fluffy white and patched coat, pointy ears, sturdy body, and piercing blue eyes, closely matching the reference photo.",
+    "scoredRegen": true
+  },
+  "labradoodle": {
+    "score": 95,
+    "reason": "The image accurately depicts a Labradoodle with its characteristic curly coat, floppy ears, and friendly expression in a natural setting."
+  },
+  "cockapoo": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Cockapoo with its characteristic curly coat, floppy ears, teddy-bear face, and mixed gold, brown, and white coloring."
+  },
+  "lurcher": {
+    "score": 100,
+    "reason": "The image perfectly depicts a Lurcher with its characteristic scruffy wire coat, slim athletic build, long legs, and folded ears."
+  },
+  "supermutt-mixed-breed": {
+    "score": 100,
+    "reason": "The image perfectly depicts a mixed breed Supermutt with the expected brown, black, and white colors, floppy ears, short coat, and a compact body."
+  }
+}

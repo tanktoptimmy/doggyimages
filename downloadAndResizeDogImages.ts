@@ -37,6 +37,7 @@ const resizeMode: ResizeMode =
   (cliMode || process.env.IMG_MODE || 'cover').toLowerCase() === 'contain' ? 'contain' : 'cover';
 
 async function downloadDogImages(dogsArray: typeof dogs) {
+
   for (const dog of dogsArray) {
     try {
       const { data: html } = await axios.get(dog.originalUrl);

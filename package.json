@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "dev": "node gallery.mjs",
+    "fetch-refs": "node kennel-club-image-fetch.mjs",
+    "score": "node --env-file-if-exists=.env score_breeds_gemini.mjs",
+    "regenerate": "node --env-file-if-exists=.env regenerate_breeds.mjs",
     "start": "ts-node downloadAndResizeDogImages.ts",
+    "process-thumbs": "ts-node process_thumbs.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",

@@ -1,0 +1,54 @@
+{
+  "basset-griffon-vendeen-petit": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T13:48:19.473Z"
+  },
+  "dandie-dinmont-terrier": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:21:52.621Z"
+  },
+  "affenpinscher": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:22:12.825Z"
+  },
+  "sealyham-terrier": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:22:16.734Z"
+  },
+  "bearded-collie": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:22:26.438Z"
+  },
+  "pyrenean-sheepdog-smooth-faced": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:22:41.771Z"
+  },
+  "retriever-curly-coated": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:22:45.645Z"
+  },
+  "spaniel-american-cocker": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:22:58.176Z"
+  },
+  "miniature-pinscher": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:23:06.566Z"
+  },
+  "newfoundland": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:23:26.320Z"
+  },
+  "chinese-crested": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:24:04.603Z"
+  },
+  "hungarian-pumi": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:24:28.187Z"
+  },
+  "pyrenean-mastiff": {
+    "status": "flagged",
+    "updatedAt": "2026-12-17T14:24:56.722Z"
+  }
+}

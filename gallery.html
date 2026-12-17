@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Dog Breeds — Image Check Gallery</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #181a1f;
+      --muted: #5c6470;
+      --border: #dfe3ea;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --flag: #b45309;
+      --flag-bg: #fef3c7;
+      --err: #b91c1c;
+      --err-bg: #fee2e2;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111318;
+        --surface: #1a1d24;
+        --text: #f1f3f5;
+        --muted: #9aa3b2;
+        --border: #2c313c;
+        --ok: #4ade80;
+        --ok-bg: #14532d;
+        --flag: #fbbf24;
+        --flag-bg: #451a03;
+        --err: #f87171;
+        --err-bg: #450a0a;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    input[type="search"] {
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--text);
+      min-width: 210px;
+    }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    main {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card.deferred {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 340px;
+    }
+    .card.is-checked { border-color: var(--ok); }
+    .card.is-flagged { border-color: var(--flag); }
+    .card.is-broken { border-color: var(--err); }
+    .thumb-wrap {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      aspect-ratio: 1 / 1;
+      background: var(--bg);
+      cursor: zoom-in;
+    }
+    .thumb-wrap.has-ref {
+      grid-template-columns: 1fr 1fr;
+      aspect-ratio: 2 / 1;
+    }
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .img-tag {
+      position: absolute;
+      bottom: 6px;
+      left: 6px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.65);
+      color: #fff;
+    }
+    .img-tag.ref {
+      left: calc(50% + 6px);
+    }
+    .badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: var(--err-bg);
+      color: var(--err);
+    }
+    .body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+    .title {
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .tip {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+      margin-bottom: auto;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .actions button { flex: 1; }
+    .btn-check.on {
+      background: var(--ok-bg);
+      color: var(--ok);
+      border-color: var(--ok);
+      font-weight: 700;
+    }
+    .btn-flag.on {
+      background: var(--flag-bg);
+      color: var(--flag);
+      border-color: var(--flag);
+      font-weight: 700;
+    }
+    dialog {
+      max-width: min(92vw, 760px);
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      background: var(--surface);
+      color: var(--text);
+    }
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(2px);
+    }
+    .modal-imgs {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .modal-imgs.has-ref {
+      grid-template-columns: 1fr 1fr;
+    }
+    .modal-img {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      background: var(--bg);
+      border-radius: 8px;
+      display: block;
+    }
+    .modal-col-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 12px;
+    }
+    .modal-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="stats" id="stats">Loading breeds...</div>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Filter by name, slug, group...">
+      <button type="button" data-filter="all" class="active">All</button>
+      <button type="button" data-filter="unchecked">Unchecked</button>
+      <button type="button" data-filter="checked">Checked</button>
+      <button type="button" data-filter="flagged">Flagged</button>
+      <button type="button" data-filter="broken">Broken</button>
+      <button type="button" data-filter="regen">Regenerated</button>
+      <button type="button" id="toggleRegen">Show regenerated</button>
+      <button type="button" id="sortScore">Sort: Lowest score</button>
+      <button type="button" id="verifyFull">Verify all full URLs</button>
+    </div>
+  </header>
+
+  <main id="grid"></main>
+
+  <dialog id="modal" closedby="any" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <div>
+        <strong id="modalTitle"></strong>
+        <div class="meta" id="modalMeta"></div>
+      </div>
+      <div class="controls">
+        <button type="button" id="modalPrev">← Prev</button>
+        <button type="button" id="modalNext">Next →</button>
+        <button type="button" id="modalClose">Close</button>
+      </div>
+    </div>
+    <div id="modalImgs" class="modal-imgs">
+      <div>
+        <div class="modal-col-label">AI Image</div>
+        <img id="modalImg" class="modal-img" alt="">
+      </div>
+      <div id="modalRefCol" hidden>
+        <div class="modal-col-label">Reference</div>
+        <img id="modalRefImg" class="modal-img" alt="">
+      </div>
+    </div>
+    <div class="modal-foot">
+      <span class="tip" id="modalTip"></span>
+      <div class="actions">
+        <button type="button" id="modalCheck" class="btn-check">✓ Checked</button>
+        <button type="button" id="modalFlag" class="btn-flag">⚠ Flag</button>
+        <a id="modalLink" target="_blank" rel="noopener noreferrer"><button type="button">Open full URL</button></a>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const BASE = 'https://spoggy.praxis-build.com';
+    const thumbUrl = (slug) =>
+      showRegen && regen[slug]
+        ? `/regenerated/thumbnail/${encodeURIComponent(slug)}.jpg`
+        : `${BASE}/thumbnail/${encodeURIComponent(slug)}.jpg`;
+    const fullUrl = (slug) =>
+      showRegen && regen[slug]
+        ? `/regenerated/full/${encodeURIComponent(slug)}.jpg`
+        : `${BASE}/full/${encodeURIComponent(slug)}.jpg`;
+
+    let breeds = [];
+    let checks = {};
+    let refs = {};
+    let scores = {};
+    let regen = {};
+    const broken = new Map(); // slug -> reason
+    let activeFilter = 'all';
+    let sortByScore = false;
+    let showRegen = true;
+    let searchQuery = '';
+    let modalSlug = null;
+    let modalList = [];
+
+    const grid = document.getElementById('grid');
+    const statsEl = document.getElementById('stats');
+    const modal = document.getElementById('modal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalMeta = document.getElementById('modalMeta');
+    const modalImgs = document.getElementById('modalImgs');
+    const modalImg = document.getElementById('modalImg');
+    const modalRefCol = document.getElementById('modalRefCol');
+    const modalRefImg = document.getElementById('modalRefImg');
+    const modalTip = document.getElementById('modalTip');
+    const modalCheck = document.getElementById('modalCheck');
+    const modalFlag = document.getElementById('modalFlag');
+    const modalLink = document.getElementById('modalLink');
+    const modalPrev = document.getElementById('modalPrev');
+    const modalNext = document.getElementById('modalNext');
+    const sortScoreBtn = document.getElementById('sortScore');
+    const toggleRegenBtn = document.getElementById('toggleRegen');
+
+    // Fallback for browsers without closedby="any" support
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      modal.addEventListener('click', (event) => {
+        if (event.target !== modal) return;
+        const rect = modal.getBoundingClientRect();
+        const inside =
+          rect.top <= event.clientY &&
+          event.clientY <= rect.top + rect.height &&
+          rect.left <= event.clientX &&
+          event.clientX <= rect.left + rect.width;
+        if (!inside) modal.close();
+      });
+    }
+
+    document.getElementById('modalClose').addEventListener('click', () => modal.close());
+
+    async function setStatus(slug, nextStatus) {
+      const current = checks[slug]?.status || 'unchecked';
+      const status = current === nextStatus ? 'unchecked' : nextStatus;
+      const res = await fetch('/api/checks', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ slug, status }),
+      });
+      if (!res.ok) return;
+      checks = await res.json();
+      render();
+      if (modal.open && modalSlug === slug) syncModalButtons(slug);
+    }
+
+    function syncModalButtons(slug) {
+      const status = checks[slug]?.status || 'unchecked';
+      modalCheck.classList.toggle('on', status === 'checked');
+      modalFlag.classList.toggle('on', status === 'flagged');
+    }
+
+    function formatScore(slug) {
+      const s = scores[slug];
+      if (!s || typeof s.score !== 'number') return '';
+      const parts = [`Score: ${s.score}`];
+      if (typeof s.simRef === 'number') parts.push(`Ref ${s.simRef}`);
+      if (typeof s.simText === 'number') parts.push(`Text ${s.simText}`);
+      return parts.join(' · ');
+    }
+
+    function openModal(breed, list) {
+      if (list) modalList = list;
+      modalSlug = breed.slug;
+      modalTitle.textContent = breed.name;
+      const scoreText = formatScore(breed.slug);
+      modalMeta.textContent = `${breed.group} · ${breed.slug}` + (scoreText ? ` · ${scoreText}` : '');
+      const reason = scores[breed.slug]?.reason;
+      modalTip.textContent = reason ? `${reason} (${breed.spotTip || ''})` : (breed.spotTip || '');
+      const url = fullUrl(breed.slug);
+      modalImg.src = url;
+      modalImg.alt = breed.name;
+      modalLink.href = url;
+      modalImg.onerror = () => {
+        broken.set(breed.slug, 'Full 404');
+        render();
+      };
+      const refSrc = refs[breed.slug];
+      if (refSrc) {
+        modalImgs.classList.add('has-ref');
+        modalRefCol.hidden = false;
+        modalRefImg.src = refSrc;
+        modalRefImg.alt = `${breed.name} reference`;
+      } else {
+        modalImgs.classList.remove('has-ref');
+        modalRefCol.hidden = true;
+        modalRefImg.removeAttribute('src');
+      }
+      syncModalButtons(breed.slug);
+      const idx = modalList.findIndex((b) => b.slug === breed.slug);
+      modalPrev.disabled = idx <= 0;
+      modalNext.disabled = idx < 0 || idx >= modalList.length - 1;
+      if (!modal.open) modal.showModal();
+    }
+
+    function stepModal(delta) {
+      const idx = modalList.findIndex((b) => b.slug === modalSlug);
+      const next = modalList[idx + delta];
+      if (next) openModal(next);
+    }
+
+    modalPrev.addEventListener('click', () => stepModal(-1));
+    modalNext.addEventListener('click', () => stepModal(1));
+    document.addEventListener('keydown', (e) => {
+      if (!modal.open) return;
+      if (e.key === 'ArrowLeft') stepModal(-1);
+      if (e.key === 'ArrowRight') stepModal(1);
+    });
+
+    modalCheck.addEventListener('click', () => modalSlug && setStatus(modalSlug, 'checked'));
+    modalFlag.addEventListener('click', () => modalSlug && setStatus(modalSlug, 'flagged'));
+
+    function updateStats() {
+      const checkedCount = breeds.filter((b) => checks[b.slug]?.status === 'checked').length;
+      const flaggedCount = breeds.filter((b) => checks[b.slug]?.status === 'flagged').length;
+      const uncheckedCount = breeds.length - checkedCount - flaggedCount;
+      statsEl.textContent =
+        `Total: ${breeds.length} · Checked: ${checkedCount} · Flagged: ${flaggedCount} · Unchecked: ${uncheckedCount} · Broken: ${broken.size}`;
+    }
+
+    function matches(breed) {
+      const status = checks[breed.slug]?.status || 'unchecked';
+      if (activeFilter === 'checked' && status !== 'checked') return false;
+      if (activeFilter === 'flagged' && status !== 'flagged') return false;
+      if (activeFilter === 'unchecked' && status !== 'unchecked') return false;
+      if (activeFilter === 'broken' && !broken.has(breed.slug)) return false;
+      if (activeFilter === 'regen' && !regen[breed.slug]) return false;
+      if (!searchQuery) return true;
+      const q = searchQuery.toLowerCase();
+      return (
+        breed.name.toLowerCase().includes(q) ||
+        breed.slug.toLowerCase().includes(q) ||
+        breed.group.toLowerCase().includes(q)
+      );
+    }
+
+    function render() {
+      updateStats();
+      const visible = breeds.filter(matches);
+      if (sortByScore) {
+        visible.sort((a, b) => (scores[a.slug]?.score ?? Infinity) - (scores[b.slug]?.score ?? Infinity));
+      }
+      const frag = document.createDocumentFragment();
+
+      visible.forEach((breed, idx) => {
+        const status = checks[breed.slug]?.status || 'unchecked';
+        const err = broken.get(breed.slug);
+        const card = document.createElement('article');
+        card.className = 'card' +
+          (idx >= 12 ? ' deferred' : '') +
+          (status === 'checked' ? ' is-checked' : '') +
+          (status === 'flagged' ? ' is-flagged' : '') +
+          (err ? ' is-broken' : '');
+
+        const thumbWrap = document.createElement('div');
+        const refSrc = refs[breed.slug];
+        thumbWrap.className = 'thumb-wrap' + (refSrc ? ' has-ref' : '');
+        thumbWrap.addEventListener('click', () => openModal(breed, visible));
+
+        const img = document.createElement('img');
+        img.src = thumbUrl(breed.slug);
+        img.alt = breed.name;
+        img.loading = idx < 12 ? 'eager' : 'lazy';
+        img.onerror = () => {
+          if (!broken.has(breed.slug)) {
+            broken.set(breed.slug, 'Thumb 404');
+            updateStats();
+            card.classList.add('is-broken');
+            if (!thumbWrap.querySelector('.badge')) {
+              const badge = document.createElement('span');
+              badge.className = 'badge';
+              badge.textContent = 'Thumb 404';
+              thumbWrap.appendChild(badge);
+            }
+          }
+        };
+        thumbWrap.appendChild(img);
+
+        if (refSrc) {
+          const aiTag = document.createElement('span');
+          aiTag.className = 'img-tag';
+          aiTag.textContent = showRegen && regen[breed.slug] ? 'New' : 'AI';
+          const refImg = document.createElement('img');
+          refImg.src = refSrc;
+          refImg.alt = `${breed.name} reference`;
+          refImg.loading = idx < 12 ? 'eager' : 'lazy';
+          const refTag = document.createElement('span');
+          refTag.className = 'img-tag ref';
+          refTag.textContent = 'Ref';
+          thumbWrap.append(aiTag, refImg, refTag);
+        }
+
+        if (err) {
+          const badge = document.createElement('span');
+          badge.className = 'badge';
+          badge.textContent = err;
+          thumbWrap.appendChild(badge);
+        }
+
+        const body = document.createElement('div');
+        body.className = 'body';
+        const title = document.createElement('div');
+        title.className = 'title';
+        title.textContent = breed.name;
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        const scoreText = formatScore(breed.slug);
+        meta.textContent = `${breed.group} · ${breed.slug}` + (scoreText ? ` · ${scoreText}` : '');
+        const tip = document.createElement('div');
+        tip.className = 'tip';
+        tip.textContent = scores[breed.slug]?.reason || breed.spotTip || '';
+
+        const actions = document.createElement('div');
+        actions.className = 'actions';
+        const checkBtn = document.createElement('button');
+        checkBtn.type = 'button';
+        checkBtn.className = 'btn-check' + (status === 'checked' ? ' on' : '');
+        checkBtn.textContent = status === 'checked' ? '✓ Checked' : 'Check';
+        checkBtn.addEventListener('click', () => setStatus(breed.slug, 'checked'));
+
+        const flagBtn = document.createElement('button');
+        flagBtn.type = 'button';
+        flagBtn.className = 'btn-flag' + (status === 'flagged' ? ' on' : '');
+        flagBtn.textContent = status === 'flagged' ? '⚠ Flagged' : 'Flag';
+        flagBtn.addEventListener('click', () => setStatus(breed.slug, 'flagged'));
+
+        actions.append(checkBtn, flagBtn);
+        body.append(title, meta, tip, actions);
+        card.append(thumbWrap, body);
+        frag.appendChild(card);
+      });
+
+      grid.replaceChildren(frag);
+    }
+
+    document.querySelectorAll('[data-filter]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('[data-filter]').forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      });
+    });
+
+    sortScoreBtn.addEventListener('click', () => {
+      sortByScore = !sortByScore;
+      sortScoreBtn.classList.toggle('active', sortByScore);
+      render();
+    });
+
+    toggleRegenBtn.addEventListener('click', () => {
+      showRegen = !showRegen;
+      toggleRegenBtn.classList.toggle('active', showRegen);
+      render();
+      if (modal.open && modalSlug) {
+        const current = breeds.find((b) => b.slug === modalSlug);
+        if (current) openModal(current);
+      }
+    });
+
+    document.getElementById('search').addEventListener('input', (e) => {
+      searchQuery = e.target.value.trim();
+      render();
+    });
+
+    document.getElementById('verifyFull').addEventListener('click', async (e) => {
+      const btn = e.currentTarget;
+      btn.disabled = true;
+      let done = 0;
+      const queue = breeds.slice();
+      async function worker() {
+        while (queue.length) {
+          const breed = queue.shift();
+          await new Promise((resolve) => {
+            const probe = new Image();
+            probe.onload = resolve;
+            probe.onerror = () => {
+              broken.set(breed.slug, broken.has(breed.slug) ? 'Both 404' : 'Full 404');
+              resolve();
+            };
+            probe.src = fullUrl(breed.slug);
+          });
+          done++;
+          if (done % 10 === 0 || done === breeds.length) {
+            btn.textContent = `Checking ${done}/${breeds.length}...`;
+          }
+        }
+      }
+      await Promise.all(Array.from({ length: 8 }, worker));
+      btn.textContent = 'Verify all full URLs';
+      btn.disabled = false;
+      render();
+    });
+
+    Promise.all([
+      fetch('/uk-dog-breeds-all.json').then((r) => r.json()),
+      fetch('/api/checks').then((r) => r.json()),
+      fetch('/api/refs').then((r) => r.json()),
+      fetch('/api/scores').then((r) => r.json()),
+      fetch('/api/regen').then((r) => r.json()),
+    ]).then(([breedList, savedChecks, savedRefs, savedScores, savedRegen]) => {
+      breeds = breedList;
+      checks = savedChecks;
+      refs = savedRefs;
+      scores = savedScores;
+      regen = savedRegen;
+      if (Object.keys(scores).length > 0) {
+        sortByScore = true;
+        sortScoreBtn.classList.add('active');
+      }
+      if (Object.keys(regen).length > 0) {
+        toggleRegenBtn.classList.add('active');
+      }
+      render();
+    });
+  </script>
+</body>
+</html>
